@@ -62,11 +62,9 @@ public sealed class SortCharactersByFrequencyCounting : ISortCharactersByFrequen
     /// </remarks>
     private static void FillResult(Span<char> result, ReadOnlySpan<(char Char, int Count)> sortedCharCounts)
     {
-        var n = result.Length;
-
         var resultIndex = 0;
 
-        for (var i = 0; resultIndex < n; i++)
+        for (var i = 0; i < sortedCharCounts.Length; i++)
         {
             var (c, count) = sortedCharCounts[i];
 
