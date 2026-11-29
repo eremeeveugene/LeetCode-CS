@@ -14,4 +14,4 @@ using LeetCode.Algorithms.SortCharactersByFrequency;
 namespace LeetCode.Tests.Algorithms.SortCharactersByFrequency;
 
 [TestClass]
-public sealed class SortCharactersByFrequencyTwoPassSortingTests : SortCharactersByFrequencyTestsBase<SortCharactersByFrequencyTwoPassSorting>;
+public sealed class SortCharactersByFrequencyArrayTests : SortCharactersByFrequencyTestsBase<SortCharactersByFrequencyArray>;
