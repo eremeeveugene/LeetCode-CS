@@ -1,23 +1,23 @@
 Summary
-  Generated on: 11/27/2026 - 12:01:52 PM
-  Coverage date: 11/27/2026 - 12:00:48 PM - 11/27/2026 - 12:01:41 PM
+  Generated on: 11/29/2026 - 10:15:57 AM
+  Coverage date: 11/29/2026 - 10:15:01 AM - 11/29/2026 - 10:15:47 AM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1500
-  Files: 1500
+  Classes: 1501
+  Files: 1501
   Line coverage: 100%
-  Covered lines: 37051
+  Covered lines: 37080
   Uncovered lines: 0
-  Coverable lines: 37051
-  Total lines: 90336
-  Branch coverage: 99.9% (12990 of 12992)
-  Covered branches: 12990
-  Total branches: 12992
-  Method coverage: 100% (2334 of 2334)
-  Full method coverage: 100% (2334 of 2334)
-  Covered methods: 2334
-  Fully covered methods: 2334
-  Total methods: 2334
+  Coverable lines: 37080
+  Total lines: 90415
+  Branch coverage: 99.9% (12996 of 12998)
+  Covered branches: 12996
+  Total branches: 12998
+  Method coverage: 100% (2336 of 2336)
+  Full method coverage: 100% (2336 of 2336)
+  Covered methods: 2336
+  Fully covered methods: 2336
+  Total methods: 2336
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1311,6 +1311,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.SortAnArray.SortAnArrayMergeSort                                                                                                         100%
   LeetCode.Algorithms.SortAnArray.SortAnArrayQuickSort                                                                                                         100%
   LeetCode.Algorithms.SortArrayByIncreasingFrequency.SortArrayByIncreasingFrequencyDictionary                                                                  100%
+  LeetCode.Algorithms.SortCharactersByFrequency.SortCharactersByFrequencyCounting                                                                              100%
   LeetCode.Algorithms.SortColors.SortColorsCountingSort                                                                                                        100%
   LeetCode.Algorithms.SortColors.SortColorsSorting                                                                                                             100%
   LeetCode.Algorithms.SortColors.SortColorsThreePointers                                                                                                       100%
