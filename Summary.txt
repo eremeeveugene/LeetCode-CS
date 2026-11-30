@@ -1,23 +1,23 @@
 Summary
-  Generated on: 11/30/2026 - 2:14:59 PM
-  Coverage date: 11/30/2026 - 2:14:13 PM - 11/30/2026 - 2:14:51 PM
+  Generated on: 11/30/2026 - 3:57:55 PM
+  Coverage date: 11/30/2026 - 3:57:06 PM - 11/30/2026 - 3:57:49 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1504
-  Files: 1504
+  Classes: 1506
+  Files: 1506
   Line coverage: 100%
-  Covered lines: 37124
+  Covered lines: 37184
   Uncovered lines: 0
-  Coverable lines: 37124
-  Total lines: 90560
-  Branch coverage: 99.9% (13008 of 13010)
-  Covered branches: 13008
-  Total branches: 13010
-  Method coverage: 100% (2339 of 2339)
-  Full method coverage: 100% (2339 of 2339)
-  Covered methods: 2339
-  Fully covered methods: 2339
-  Total methods: 2339
+  Coverable lines: 37184
+  Total lines: 90724
+  Branch coverage: 99.9% (13020 of 13022)
+  Covered branches: 13020
+  Total branches: 13022
+  Method coverage: 100% (2343 of 2343)
+  Full method coverage: 100% (2343 of 2343)
+  Covered methods: 2343
+  Fully covered methods: 2343
+  Total methods: 2343
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -48,6 +48,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.AngleBetweenHandsOfAClock.AngleBetweenHandsOfAClockMath                                                                                  100%
   LeetCode.Algorithms.AppendCharactersToStringToMakeSubsequence.AppendCharactersToStringToMakeSubsequenceTwoPointers                                           100%
   LeetCode.Algorithms.AppleRedistributionIntoBoxes.AppleRedistributionIntoBoxesGreedy                                                                          100%
+  LeetCode.Algorithms.ApplyDiscountEveryNOrders.ApplyDiscountEveryNOrdersDictionary                                                                            100%
+  LeetCode.Algorithms.ApplyDiscountEveryNOrders.ApplyDiscountEveryNOrdersLookup                                                                                100%
   LeetCode.Algorithms.ApplyDiscountToPrices.ApplyDiscountToPricesIterative                                                                                     100%
   LeetCode.Algorithms.ApplyOperationsToAnArray.ApplyOperationsToAnArrayTwoPointers                                                                             100%
   LeetCode.Algorithms.ArithmeticSubarrays.ArithmeticSubarraysHashSet                                                                                           100%
