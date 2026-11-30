@@ -16,7 +16,7 @@ public sealed class ApplyDiscountEveryNOrdersDictionary : IApplyDiscountEveryNOr
 {
     private readonly double _discountMultiplier;
     private readonly int _n;
-    private readonly Dictionary<int, int> _productToPriceDictionary;
+    private readonly Dictionary<int, int> _productToPriceDictionary = [];
 
     private int _customersCount;
 
@@ -37,8 +37,6 @@ public sealed class ApplyDiscountEveryNOrdersDictionary : IApplyDiscountEveryNOr
         _discountMultiplier = (100 - discount) / 100.0;
 
         var productsLength = products.Length;
-
-        _productToPriceDictionary = new Dictionary<int, int>(productsLength);
 
         for (var i = 0; i < productsLength; i++)
         {
