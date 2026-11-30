@@ -1,23 +1,23 @@
 Summary
-  Generated on: 11/29/2026 - 10:15:57 AM
-  Coverage date: 11/29/2026 - 10:15:01 AM - 11/29/2026 - 10:15:47 AM
+  Generated on: 11/30/2026 - 2:14:59 PM
+  Coverage date: 11/30/2026 - 2:14:13 PM - 11/30/2026 - 2:14:51 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1501
-  Files: 1501
+  Classes: 1504
+  Files: 1504
   Line coverage: 100%
-  Covered lines: 37080
+  Covered lines: 37124
   Uncovered lines: 0
-  Coverable lines: 37080
-  Total lines: 90415
-  Branch coverage: 99.9% (12996 of 12998)
-  Covered branches: 12996
-  Total branches: 12998
-  Method coverage: 100% (2336 of 2336)
-  Full method coverage: 100% (2336 of 2336)
-  Covered methods: 2336
-  Fully covered methods: 2336
-  Total methods: 2336
+  Coverable lines: 37124
+  Total lines: 90560
+  Branch coverage: 99.9% (13008 of 13010)
+  Covered branches: 13008
+  Total branches: 13010
+  Method coverage: 100% (2339 of 2339)
+  Full method coverage: 100% (2339 of 2339)
+  Covered methods: 2339
+  Fully covered methods: 2339
+  Total methods: 2339
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1500,6 +1500,9 @@ LeetCode                                                                        
   LeetCode.Algorithms.WordSearch.WordSearchRecursive                                                                                                           100%
   LeetCode.Algorithms.WordSubsets.WordSubsetsFrequencyFiltering                                                                                                100%
   LeetCode.Algorithms.WordsWithinTwoEditsOfDictionary.WordsWithinTwoEditsOfDictionaryBruteForce                                                                100%
+  LeetCode.Algorithms.XOfAKindInADeckOfCards.XOfAKindInADeckOfCardsBase                                                                                        100%
+  LeetCode.Algorithms.XOfAKindInADeckOfCards.XOfAKindInADeckOfCardsDictionary                                                                                  100%
+  LeetCode.Algorithms.XOfAKindInADeckOfCards.XOfAKindInADeckOfCardsLookup                                                                                      100%
   LeetCode.Algorithms.XorAfterRangeMultiplicationQueries1.XorAfterRangeMultiplicationQueries1Simulation                                                        100%
   LeetCode.Algorithms.XOROperationInAnArray.XOROperationInAnArrayIterative                                                                                     100%
   LeetCode.Algorithms.XORQueriesOfSubarray.XORQueriesOfSubarrayIterative                                                                                       100%
