@@ -359,6 +359,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [904. Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/description/)
 - [908. Smallest Range I](https://leetcode.com/problems/smallest-range-i/description/)
 - [912. Sort an Array](https://leetcode.com/problems/sort-an-array/description/)
+- [914. X of a Kind in a Deck of Cards](https://leetcode.com/problems/x-of-a-kind-in-a-deck-of-cards/description/)
 - [916. Word Subsets](https://leetcode.com/problems/word-subsets/description/)
 - [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/description/)
 - [930. Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/description/)
