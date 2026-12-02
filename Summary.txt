@@ -1,23 +1,23 @@
 Summary
-  Generated on: 11/30/2026 - 3:57:55 PM
-  Coverage date: 11/30/2026 - 3:57:06 PM - 11/30/2026 - 3:57:49 PM
+  Generated on: 12/2/2026 - 4:06:32 PM
+  Coverage date: 12/2/2026 - 4:05:30 PM - 12/2/2026 - 4:06:22 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1506
-  Files: 1506
+  Classes: 1507
+  Files: 1507
   Line coverage: 100%
-  Covered lines: 37184
+  Covered lines: 37265
   Uncovered lines: 0
-  Coverable lines: 37184
-  Total lines: 90724
-  Branch coverage: 99.9% (13020 of 13022)
-  Covered branches: 13020
-  Total branches: 13022
-  Method coverage: 100% (2343 of 2343)
-  Full method coverage: 100% (2343 of 2343)
-  Covered methods: 2343
-  Fully covered methods: 2343
-  Total methods: 2343
+  Coverable lines: 37265
+  Total lines: 90919
+  Branch coverage: 99.9% (13048 of 13050)
+  Covered branches: 13048
+  Total branches: 13050
+  Method coverage: 100% (2350 of 2350)
+  Full method coverage: 100% (2350 of 2350)
+  Covered methods: 2350
+  Fully covered methods: 2350
+  Total methods: 2350
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -349,6 +349,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.DesignRideSharingSystem.DesignRideSharingSystemFixedArrays                                                                               100%
   LeetCode.Algorithms.DesignRideSharingSystem.DesignRideSharingSystemQueueWithHashSet                                                                          100%
   LeetCode.Algorithms.DesignSpreadsheet.DesignSpreadsheetMatrix                                                                                                100%
+  LeetCode.Algorithms.DesignSql.DesignSqlDictionary                                                                                                            100%
   LeetCode.Algorithms.DesignStackWithIncrementOperation.DesignStackWithIncrementOperationArray                                                                 100%
   LeetCode.Algorithms.DesignStackWithIncrementOperation.DesignStackWithIncrementOperationLinkedList                                                            100%
   LeetCode.Algorithms.DesignTaskManager.DesignTaskManagerDictionaryWithPriorityQueue                                                                           100%
