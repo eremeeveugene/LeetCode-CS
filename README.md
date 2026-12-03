@@ -608,6 +608,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [2029. Stone Game IX](https://leetcode.com/problems/stone-game-ix/description/)
 - [2032. Two Out of Three](https://leetcode.com/problems/two-out-of-three/description/)
 - [2033. Minimum Operations to Make a Uni-Value Grid](https://leetcode.com/problems/minimum-operations-to-make-a-uni-value-grid/description/)
+- [2034. Stock Price Fluctuation](https://leetcode.com/problems/stock-price-fluctuation/description/)
 - [2037. Minimum Number of Moves to Seat Everyone](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/description/)
 - [2043. Simple Bank System](https://leetcode.com/problems/simple-bank-system/description/)
 - [2044. Count Number of Maximum Bitwise-OR Subsets](https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/description/)
