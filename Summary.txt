@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/3/2026 - 8:42:57 AM
-  Coverage date: 12/3/2026 - 8:42:05 AM - 12/3/2026 - 8:42:49 AM
+  Generated on: 12/3/2026 - 2:48:14 PM
+  Coverage date: 12/3/2026 - 2:47:11 PM - 12/3/2026 - 2:48:05 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1508
-  Files: 1508
+  Classes: 1510
+  Files: 1510
   Line coverage: 100%
-  Covered lines: 37281
+  Covered lines: 37331
   Uncovered lines: 0
-  Coverable lines: 37281
-  Total lines: 90985
-  Branch coverage: 99.9% (13048 of 13050)
-  Covered branches: 13048
-  Total branches: 13050
-  Method coverage: 100% (2354 of 2354)
-  Full method coverage: 100% (2354 of 2354)
-  Covered methods: 2354
-  Fully covered methods: 2354
-  Total methods: 2354
+  Coverable lines: 37331
+  Total lines: 91152
+  Branch coverage: 99.9% (13056 of 13058)
+  Covered branches: 13056
+  Total branches: 13058
+  Method coverage: 100% (2365 of 2365)
+  Full method coverage: 100% (2365 of 2365)
+  Covered methods: 2365
+  Fully covered methods: 2365
+  Total methods: 2365
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1347,6 +1347,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.SquaresOfSortedArray.SquaresOfSortedArrayIterative                                                                                       100%
   LeetCode.Algorithms.SquaresOfSortedArray.SquaresOfSortedArraySort                                                                                            100%
   LeetCode.Algorithms.SquaresOfSortedArray.SquaresOfSortedArrayTwoPointers                                                                                     100%
+  LeetCode.Algorithms.StockPriceFluctuation.StockPriceFluctuationPriorityQueue                                                                                 100%
+  LeetCode.Algorithms.StockPriceFluctuation.StockPriceFluctuationSortedSet                                                                                     100%
   LeetCode.Algorithms.StoneGame.StoneGameDynamicProgramming                                                                                                    100%
   LeetCode.Algorithms.StoneGame.StoneGameMathematical                                                                                                          100%
   LeetCode.Algorithms.StoneGame2.StoneGame2DynamicProgramming                                                                                                  100%
