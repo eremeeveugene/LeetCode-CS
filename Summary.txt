@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/2/2026 - 4:06:32 PM
-  Coverage date: 12/2/2026 - 4:05:30 PM - 12/2/2026 - 4:06:22 PM
+  Generated on: 12/3/2026 - 8:42:57 AM
+  Coverage date: 12/3/2026 - 8:42:05 AM - 12/3/2026 - 8:42:49 AM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1507
-  Files: 1507
+  Classes: 1508
+  Files: 1508
   Line coverage: 100%
-  Covered lines: 37265
+  Covered lines: 37281
   Uncovered lines: 0
-  Coverable lines: 37265
-  Total lines: 90919
+  Coverable lines: 37281
+  Total lines: 90985
   Branch coverage: 99.9% (13048 of 13050)
   Covered branches: 13048
   Total branches: 13050
-  Method coverage: 100% (2350 of 2350)
-  Full method coverage: 100% (2350 of 2350)
-  Covered methods: 2350
-  Fully covered methods: 2350
-  Total methods: 2350
+  Method coverage: 100% (2354 of 2354)
+  Full method coverage: 100% (2354 of 2354)
+  Covered methods: 2354
+  Fully covered methods: 2354
+  Total methods: 2354
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1095,6 +1095,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.PathWithMaximumProbability.PathWithMaximumProbabilityBase                                                                                100%
   LeetCode.Algorithms.PathWithMaximumProbability.PathWithMaximumProbabilityDepthFirstSearch                                                                    100%
   LeetCode.Algorithms.PathWithMaximumProbability.PathWithMaximumProbabilityDijkstra                                                                            100%
+  LeetCode.Algorithms.PeekingIterator.PeekingIteratorLookahead                                                                                                 100%
   LeetCode.Algorithms.PerfectSquares.PerfectSquaresIterative                                                                                                   100%
   LeetCode.Algorithms.PermutationInString.PermutationInStringSlidingWindowArray                                                                                100%
   LeetCode.Algorithms.PermutationInString.PermutationInStringSlidingWindowDictionary                                                                           100%
