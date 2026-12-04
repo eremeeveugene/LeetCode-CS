@@ -139,6 +139,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [146. LRU Cache](https://leetcode.com/problems/lru-cache/description/)
 - [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/)
 - [154. Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/description/)
+- [155. Min Stack](https://leetcode.com/problems/min-stack/description/)
 - [160. Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/description/)
 - [165. Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/description/)
 - [166. Fraction to Recurring Decimal](https://leetcode.com/problems/fraction-to-recurring-decimal/description/)
