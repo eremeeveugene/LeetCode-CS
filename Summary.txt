@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/3/2026 - 2:48:14 PM
-  Coverage date: 12/3/2026 - 2:47:11 PM - 12/3/2026 - 2:48:05 PM
+  Generated on: 12/4/2026 - 10:52:19 PM
+  Coverage date: 12/4/2026 - 10:51:27 PM - 12/4/2026 - 10:52:12 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1510
-  Files: 1510
+  Classes: 1511
+  Files: 1511
   Line coverage: 100%
-  Covered lines: 37331
+  Covered lines: 37349
   Uncovered lines: 0
-  Coverable lines: 37331
-  Total lines: 91152
-  Branch coverage: 99.9% (13056 of 13058)
-  Covered branches: 13056
-  Total branches: 13058
-  Method coverage: 100% (2365 of 2365)
-  Full method coverage: 100% (2365 of 2365)
-  Covered methods: 2365
-  Fully covered methods: 2365
-  Total methods: 2365
+  Coverable lines: 37349
+  Total lines: 91217
+  Branch coverage: 99.9% (13058 of 13060)
+  Covered branches: 13058
+  Total branches: 13060
+  Method coverage: 100% (2370 of 2370)
+  Full method coverage: 100% (2370 of 2370)
+  Covered methods: 2370
+  Fully covered methods: 2370
+  Total methods: 2370
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -982,6 +982,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.MinimumTotalDistanceTraveled.MinimumTotalDistanceTraveledDynamicProgramming                                                              100%
   LeetCode.Algorithms.MinimumTotalDistanceTraveled.MinimumTotalDistanceTraveledMonotonicQueue                                                                  100%
   LeetCode.Algorithms.MinimumValueOfMergedIntegers.MinimumValueOfMergedIntegersMath                                                                            100%
+  LeetCode.Algorithms.MinStack.MinStackPairs                                                                                                                   100%
   LeetCode.Algorithms.MirrorDistanceOfAnInteger.MirrorDistanceOfAnIntegerMath                                                                                  100%
   LeetCode.Algorithms.MissingNumber.MissingNumberCumulativeSum                                                                                                 100%
   LeetCode.Algorithms.MissingNumber.MissingNumberIterativeSumAndSubtract                                                                                       100%
