@@ -254,6 +254,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [523. Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/description/)
 - [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/description/)
 - [530. Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/description/)
+- [535. Encode and Decode TinyURL](https://leetcode.com/problems/encode-and-decode-tinyurl/description/)
 - [539. Minimum Time Difference](https://leetcode.com/problems/minimum-time-difference/description/)
 - [541. Reverse String II](https://leetcode.com/problems/reverse-string-ii/description/)
 - [542. 01 Matrix](https://leetcode.com/problems/01-matrix/description/)
