@@ -17,8 +17,8 @@ namespace LeetCode.Algorithms.FrequencyTracker;
 /// </remarks>
 public sealed class FrequencyTrackerDictionary : IFrequencyTracker
 {
-    private readonly Dictionary<int, int> _frequencyToCountDictionary = new();
-    private readonly Dictionary<int, int> _numberToFrequencyDictionary = new();
+    private readonly Dictionary<int, int> _frequencyToCountDictionary = [];
+    private readonly Dictionary<int, int> _numberToFrequencyDictionary = [];
 
     /// <inheritdoc />
     /// <remarks>
