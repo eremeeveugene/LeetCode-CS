@@ -14,7 +14,9 @@ namespace LeetCode.Algorithms.EncodeAndDecodeTinyUrl;
 /// <inheritdoc />
 public sealed class EncodeAndDecodeTinyUrlCounter : IEncodeAndDecodeTinyUrl
 {
-    private const string ShortUrlPrefix = "http://tinyurl.com/";
+    private const string ShortUrlHost = "tinyurl.com";
+
+    private static readonly string ShortUrlPrefix = $"{Uri.UriSchemeHttps}{Uri.SchemeDelimiter}{ShortUrlHost}/";
 
     private readonly Dictionary<string, string> _longUrlToShortUrlDictionary = [];
 
