@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/4/2026 - 10:52:19 PM
-  Coverage date: 12/4/2026 - 10:51:27 PM - 12/4/2026 - 10:52:12 PM
+  Generated on: 12/5/2026 - 8:47:35 PM
+  Coverage date: 12/5/2026 - 8:46:44 PM - 12/5/2026 - 8:47:27 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1511
-  Files: 1511
+  Classes: 1513
+  Files: 1513
   Line coverage: 100%
-  Covered lines: 37349
+  Covered lines: 37385
   Uncovered lines: 0
-  Coverable lines: 37349
-  Total lines: 91217
-  Branch coverage: 99.9% (13058 of 13060)
-  Covered branches: 13058
-  Total branches: 13060
-  Method coverage: 100% (2370 of 2370)
-  Full method coverage: 100% (2370 of 2370)
-  Covered methods: 2370
-  Fully covered methods: 2370
-  Total methods: 2370
+  Coverable lines: 37385
+  Total lines: 91351
+  Branch coverage: 99.9% (13064 of 13066)
+  Covered branches: 13064
+  Total branches: 13066
+  Method coverage: 100% (2379 of 2379)
+  Full method coverage: 100% (2379 of 2379)
+  Covered methods: 2379
+  Fully covered methods: 2379
+  Total methods: 2379
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -393,6 +393,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.DoubleNumberRepresentedAsLinkedList.DoubleNumberRepresentedAsLinkedListIterative                                                         100%
   LeetCode.Algorithms.DoubleNumberRepresentedAsLinkedList.DoubleNumberRepresentedAsLinkedListStack                                                             100%
   LeetCode.Algorithms.ElevatorRequests1.ElevatorRequests1Simulation                                                                                            100%
+  LeetCode.Algorithms.EncodeAndDecodeTinyUrl.EncodeAndDecodeTinyUrlCounter                                                                                     100%
+  LeetCode.Algorithms.EncodeAndDecodeTinyUrl.EncodeAndDecodeTinyUrlRandom                                                                                      100%
   LeetCode.Algorithms.EqualScoreSubstrings.EqualScoreSubstringsPrefixSum                                                                                       100%
   LeetCode.Algorithms.EqualSumGridPartition1.EqualSumGridPartition1PrecomputedPrefixSum                                                                        100%
   LeetCode.Algorithms.EqualSumGridPartition1.EqualSumGridPartition1PrefixSum                                                                                   100%
