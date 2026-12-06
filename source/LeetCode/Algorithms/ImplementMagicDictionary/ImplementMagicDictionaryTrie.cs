@@ -104,21 +104,11 @@ public sealed class ImplementMagicDictionaryTrie : IImplementMagicDictionary
                 continue;
             }
 
-            if (i == letterIndex)
-            {
-                var isFoundWithOneChange = SearchWithOneChange(childNode, searchWord, nextIndex);
+            var isFound = i == letterIndex
+                ? SearchWithOneChange(childNode, searchWord, nextIndex)
+                : SearchExactly(childNode, searchWord, nextIndex);
 
-                if (isFoundWithOneChange)
-                {
-                    return true;
-                }
-
-                continue;
-            }
-
-            var isFoundExactly = SearchExactly(childNode, searchWord, nextIndex);
-
-            if (isFoundExactly)
+            if (isFound)
             {
                 return true;
             }
