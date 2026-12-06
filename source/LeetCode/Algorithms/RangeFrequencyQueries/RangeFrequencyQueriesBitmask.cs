@@ -51,91 +51,18 @@ public sealed class RangeFrequencyQueriesBitmask : IRangeFrequencyQueries
         _occupiedBlockRanks = new int[ValuesCount * _wordsPerValue];
         _occupiedBlockStarts = new int[ValuesCount + 1];
 
-        var lastBlocks = new int[ValuesCount];
-
-        Array.Fill(lastBlocks, -1);
-
-        for (var i = 0; i < n; i++)
-        {
-            var value = arr[i];
-            var block = GetBlock(i);
-
-            if (lastBlocks[value] == block)
-            {
-                continue;
-            }
-
-            lastBlocks[value] = block;
-
-            var wordIndex = GetWordIndex(value, block);
-            var blockBitIndex = GetBitIndex(block);
-
-            SetBit(ref _occupiedBlockBits[wordIndex], blockBitIndex);
-
-            _occupiedBlockStarts[value + 1]++;
-        }
-
-        for (var value = 0; value < ValuesCount; value++)
-        {
-            _occupiedBlockStarts[value + 1] += _occupiedBlockStarts[value] + 1;
-        }
+        MarkOccupiedBlocks(arr);
+        BuildOccupiedBlockStarts();
 
         var entriesCount = _occupiedBlockStarts[ValuesCount];
 
         _occupiedBlockMasks = new ulong[entriesCount];
         _occupiedBlockPrefixCounts = new int[entriesCount];
 
-        var entryIndices = new int[ValuesCount];
-        var frequencies = new int[ValuesCount];
+        var frequencies = FillOccupiedBlockEntries(arr);
 
-        for (var value = 0; value < ValuesCount; value++)
-        {
-            entryIndices[value] = _occupiedBlockStarts[value] - 1;
-        }
-
-        Array.Fill(lastBlocks, -1);
-
-        for (var i = 0; i < n; i++)
-        {
-            var value = arr[i];
-            var block = GetBlock(i);
-
-            if (lastBlocks[value] < block)
-            {
-                lastBlocks[value] = block;
-                entryIndices[value]++;
-
-                _occupiedBlockPrefixCounts[entryIndices[value]] = frequencies[value];
-            }
-
-            var entryIndex = entryIndices[value];
-            var positionBitIndex = GetBitIndex(i);
-
-            SetBit(ref _occupiedBlockMasks[entryIndex], positionBitIndex);
-
-            frequencies[value]++;
-        }
-
-        for (var value = 0; value < ValuesCount; value++)
-        {
-            var sentinelIndex = _occupiedBlockStarts[value + 1] - 1;
-
-            _occupiedBlockPrefixCounts[sentinelIndex] = frequencies[value];
-
-            var baseIndex = value * _wordsPerValue;
-            var rank = 0;
-
-            for (var word = 0; word < _wordsPerValue; word++)
-            {
-                var wordIndex = baseIndex + word;
-
-                _occupiedBlockRanks[wordIndex] = rank;
-
-                var occupiedBlocksCount = BitOperations.PopCount(_occupiedBlockBits[wordIndex]);
-
-                rank += occupiedBlocksCount;
-            }
-        }
+        FillTotalFrequencies(frequencies);
+        BuildOccupiedBlockRanks();
     }
 
     /// <inheritdoc />
@@ -181,6 +108,149 @@ public sealed class RangeFrequencyQueriesBitmask : IRangeFrequencyQueries
         var earlierPositionsCount = CountLowerBits(_occupiedBlockMasks[entryIndex], positionBitIndex);
 
         return frequency + earlierPositionsCount;
+    }
+
+    /// <summary>
+    ///     Marks every block each value occupies and counts the occupied blocks per value one slot ahead in the starts.
+    /// </summary>
+    /// <param name="arr">The array to index.</param>
+    /// <remarks>
+    ///     Time complexity - O(n + V), where V is the number of possible values
+    ///     Space complexity - O(V), where V is the number of possible values
+    /// </remarks>
+    private void MarkOccupiedBlocks(int[] arr)
+    {
+        var n = arr.Length;
+        var lastBlocks = new int[ValuesCount];
+
+        Array.Fill(lastBlocks, -1);
+
+        for (var i = 0; i < n; i++)
+        {
+            var value = arr[i];
+            var block = GetBlock(i);
+
+            if (lastBlocks[value] == block)
+            {
+                continue;
+            }
+
+            lastBlocks[value] = block;
+
+            var wordIndex = GetWordIndex(value, block);
+            var blockBitIndex = GetBitIndex(block);
+
+            SetBit(ref _occupiedBlockBits[wordIndex], blockBitIndex);
+
+            _occupiedBlockStarts[value + 1]++;
+        }
+    }
+
+    /// <summary>
+    ///     Turns the per-value occupied block counts into start offsets, reserving one sentinel entry per value.
+    /// </summary>
+    /// <remarks>
+    ///     Time complexity - O(V), where V is the number of possible values
+    ///     Space complexity - O(1)
+    /// </remarks>
+    private void BuildOccupiedBlockStarts()
+    {
+        for (var value = 0; value < ValuesCount; value++)
+        {
+            _occupiedBlockStarts[value + 1] += _occupiedBlockStarts[value] + 1;
+        }
+    }
+
+    /// <summary>
+    ///     Records, for every occupied block, the positions of its value and the count of that value's earlier occurrences.
+    /// </summary>
+    /// <param name="arr">The array to index.</param>
+    /// <returns>The total frequency of every value.</returns>
+    /// <remarks>
+    ///     Time complexity - O(n + V), where V is the number of possible values
+    ///     Space complexity - O(V), where V is the number of possible values
+    /// </remarks>
+    private int[] FillOccupiedBlockEntries(int[] arr)
+    {
+        var n = arr.Length;
+        var lastBlocks = new int[ValuesCount];
+        var entryIndices = new int[ValuesCount];
+        var frequencies = new int[ValuesCount];
+
+        Array.Fill(lastBlocks, -1);
+
+        for (var value = 0; value < ValuesCount; value++)
+        {
+            entryIndices[value] = _occupiedBlockStarts[value] - 1;
+        }
+
+        for (var i = 0; i < n; i++)
+        {
+            var value = arr[i];
+            var block = GetBlock(i);
+
+            if (lastBlocks[value] < block)
+            {
+                lastBlocks[value] = block;
+                entryIndices[value]++;
+
+                _occupiedBlockPrefixCounts[entryIndices[value]] = frequencies[value];
+            }
+
+            var entryIndex = entryIndices[value];
+            var positionBitIndex = GetBitIndex(i);
+
+            SetBit(ref _occupiedBlockMasks[entryIndex], positionBitIndex);
+
+            frequencies[value]++;
+        }
+
+        return frequencies;
+    }
+
+    /// <summary>
+    ///     Stores each value's total frequency in its sentinel entry, which answers prefixes past its last occupied block.
+    /// </summary>
+    /// <param name="frequencies">The total frequency of every value.</param>
+    /// <remarks>
+    ///     Time complexity - O(V), where V is the number of possible values
+    ///     Space complexity - O(1)
+    /// </remarks>
+    private void FillTotalFrequencies(int[] frequencies)
+    {
+        for (var value = 0; value < ValuesCount; value++)
+        {
+            var sentinelIndex = _occupiedBlockStarts[value + 1] - 1;
+
+            _occupiedBlockPrefixCounts[sentinelIndex] = frequencies[value];
+        }
+    }
+
+    /// <summary>
+    ///     Stores, for every bitmap word, the number of occupied blocks in the earlier words of the same value.
+    /// </summary>
+    /// <remarks>
+    ///     Time complexity - O(V * w), where V is the number of possible values and w = n / 4096
+    ///     Space complexity - O(1)
+    /// </remarks>
+    private void BuildOccupiedBlockRanks()
+    {
+        for (var value = 0; value < ValuesCount; value++)
+        {
+            var baseIndex = value * _wordsPerValue;
+            var rank = 0;
+
+            for (var word = 0; word < _wordsPerValue; word++)
+            {
+                var wordIndex = baseIndex + word;
+
+                _occupiedBlockRanks[wordIndex] = rank;
+
+                var occupiedBlocksCount = BitOperations.PopCount(_occupiedBlockBits[wordIndex]);
+
+                rank += occupiedBlocksCount;
+            }
+        }
     }
 
     /// <summary>
