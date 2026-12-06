@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/6/2026 - 11:23:52 AM
-  Coverage date: 12/6/2026 - 11:23:03 AM - 12/6/2026 - 11:23:46 AM
+  Generated on: 12/6/2026 - 3:33:53 PM
+  Coverage date: 12/6/2026 - 3:32:33 PM - 12/6/2026 - 3:33:33 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1517
-  Files: 1517
+  Classes: 1520
+  Files: 1520
   Line coverage: 100%
-  Covered lines: 37556
+  Covered lines: 37745
   Uncovered lines: 0
-  Coverable lines: 37556
-  Total lines: 91819
-  Branch coverage: 99.9% (13120 of 13122)
-  Covered branches: 13120
-  Total branches: 13122
-  Method coverage: 100% (2397 of 2397)
-  Full method coverage: 100% (2397 of 2397)
-  Covered methods: 2397
-  Fully covered methods: 2397
-  Total methods: 2397
+  Coverable lines: 37745
+  Total lines: 92337
+  Branch coverage: 99.9% (13154 of 13156)
+  Covered branches: 13154
+  Total branches: 13156
+  Method coverage: 100% (2417 of 2417)
+  Full method coverage: 100% (2417 of 2417)
+  Covered methods: 2417
+  Fully covered methods: 2417
+  Total methods: 2417
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1141,6 +1141,9 @@ LeetCode                                                                        
   LeetCode.Algorithms.RandomPickIndex.RandomPickIndexDictionary                                                                                                100%
   LeetCode.Algorithms.RandomPickIndex.RandomPickIndexReservoirSampling                                                                                         100%
   LeetCode.Algorithms.RangeAddition2.RangeAddition2Greedy                                                                                                      100%
+  LeetCode.Algorithms.RangeFrequencyQueries.RangeFrequencyQueriesBinarySearch                                                                                  100%
+  LeetCode.Algorithms.RangeFrequencyQueries.RangeFrequencyQueriesBitmask                                                                                       100%
+  LeetCode.Algorithms.RangeFrequencyQueries.RangeFrequencyQueriesBruteForce                                                                                    100%
   LeetCode.Algorithms.RangeProductQueriesOfPowers.RangeProductQueriesOfPowersPrefixSum                                                                         100%
   LeetCode.Algorithms.RangeSumOfBST.RangeSumOfBSTBreadthFirstSearch                                                                                            100%
   LeetCode.Algorithms.RangeSumOfBST.RangeSumOfBSTDepthFirstSearchRecursive                                                                                     100%
