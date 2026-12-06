@@ -44,9 +44,9 @@ public sealed class RangeFrequencyQueriesBitmask : IRangeFrequencyQueries
     public RangeFrequencyQueriesBitmask(int[] arr)
     {
         var n = arr.Length;
-        var blocksCount = (n >> BlockShift) + 1;
+        var blocksCount = GetBlock(n) + 1;
 
-        _wordsPerValue = (blocksCount >> BlockShift) + 1;
+        _wordsPerValue = GetWord(blocksCount) + 1;
         _occupiedBlockBits = new ulong[ValuesCount * _wordsPerValue];
         _occupiedBlockRanks = new int[ValuesCount * _wordsPerValue];
         _occupiedBlockStarts = new int[ValuesCount + 1];
@@ -58,7 +58,7 @@ public sealed class RangeFrequencyQueriesBitmask : IRangeFrequencyQueries
         for (var i = 0; i < n; i++)
         {
             var value = arr[i];
-            var block = i >> BlockShift;
+            var block = GetBlock(i);
 
             if (lastBlocks[value] == block)
             {
@@ -67,9 +67,11 @@ public sealed class RangeFrequencyQueriesBitmask : IRangeFrequencyQueries
 
             lastBlocks[value] = block;
 
-            var wordIndex = (value * _wordsPerValue) + (block >> BlockShift);
+            var wordIndex = GetWordIndex(value, block);
+            var blockBitIndex = GetBitIndex(block);
 
-            _occupiedBlockBits[wordIndex] |= 1UL << (block & BitIndexMask);
+            SetBit(ref _occupiedBlockBits[wordIndex], blockBitIndex);
+
             _occupiedBlockStarts[value + 1]++;
         }
 
@@ -96,7 +98,7 @@ public sealed class RangeFrequencyQueriesBitmask : IRangeFrequencyQueries
         for (var i = 0; i < n; i++)
         {
             var value = arr[i];
-            var block = i >> BlockShift;
+            var block = GetBlock(i);
 
             if (lastBlocks[value] < block)
             {
@@ -107,8 +109,10 @@ public sealed class RangeFrequencyQueriesBitmask : IRangeFrequencyQueries
             }
 
             var entryIndex = entryIndices[value];
+            var positionBitIndex = GetBitIndex(i);
 
-            _occupiedBlockMasks[entryIndex] |= 1UL << (i & BitIndexMask);
+            SetBit(ref _occupiedBlockMasks[entryIndex], positionBitIndex);
+
             frequencies[value]++;
         }
 
@@ -159,23 +163,131 @@ public sealed class RangeFrequencyQueriesBitmask : IRangeFrequencyQueries
     /// </remarks>
     private int GetPrefixFrequency(int value, int length)
     {
-        var block = length >> BlockShift;
-        var blockBit = block & BitIndexMask;
-        var wordIndex = (value * _wordsPerValue) + (block >> BlockShift);
-        var word = _occupiedBlockBits[wordIndex];
-        var earlierBlocksMask = (1UL << blockBit) - 1;
-        var earlierBlocksCount = BitOperations.PopCount(word & earlierBlocksMask);
+        var block = GetBlock(length);
+        var blockBitIndex = GetBitIndex(block);
+        var wordIndex = GetWordIndex(value, block);
+        var occupiedBlocks = _occupiedBlockBits[wordIndex];
+        var earlierBlocksCount = CountLowerBits(occupiedBlocks, blockBitIndex);
         var entryIndex = _occupiedBlockStarts[value] + _occupiedBlockRanks[wordIndex] + earlierBlocksCount;
         var frequency = _occupiedBlockPrefixCounts[entryIndex];
+        var isBlockOccupied = IsBitSet(occupiedBlocks, blockBitIndex);
 
-        if (((word >> blockBit) & 1) == 0)
+        if (!isBlockOccupied)
         {
             return frequency;
         }
 
-        var earlierPositionsMask = (1UL << (length & BitIndexMask)) - 1;
-        var earlierPositionsCount = BitOperations.PopCount(_occupiedBlockMasks[entryIndex] & earlierPositionsMask);
+        var positionBitIndex = GetBitIndex(length);
+        var earlierPositionsCount = CountLowerBits(_occupiedBlockMasks[entryIndex], positionBitIndex);
 
         return frequency + earlierPositionsCount;
+    }
+
+    /// <summary>
+    ///     Finds the index of the bitmap word that holds the occupancy bit of <paramref name="block" /> for
+    ///     <paramref name="value" />.
+    /// </summary>
+    /// <param name="value">The value whose block bitmap is addressed.</param>
+    /// <param name="block">The block whose occupancy bit is addressed.</param>
+    /// <returns>The index into the block bitmaps of the word that holds the bit.</returns>
+    /// <remarks>
+    ///     Time complexity - O(1)
+    ///     Space complexity - O(1)
+    /// </remarks>
+    private int GetWordIndex(int value, int block)
+    {
+        var word = GetWord(block);
+
+        return (value * _wordsPerValue) + word;
+    }
+
+    /// <summary>
+    ///     Finds the block that contains <paramref name="position" />.
+    /// </summary>
+    /// <param name="position">The position in the array.</param>
+    /// <returns>The index of the 64-position block that contains <paramref name="position" />.</returns>
+    /// <remarks>
+    ///     Time complexity - O(1)
+    ///     Space complexity - O(1)
+    /// </remarks>
+    private static int GetBlock(int position)
+    {
+        return position >> BlockShift;
+    }
+
+    /// <summary>
+    ///     Finds the bitmap word, relative to the start of a value's bitmap, that holds the bit of <paramref name="block" />.
+    /// </summary>
+    /// <param name="block">The block whose word is looked up.</param>
+    /// <returns>The index of the 64-block word that holds <paramref name="block" />.</returns>
+    /// <remarks>
+    ///     Time complexity - O(1)
+    ///     Space complexity - O(1)
+    /// </remarks>
+    private static int GetWord(int block)
+    {
+        return block >> BlockShift;
+    }
+
+    /// <summary>
+    ///     Finds the bit that represents <paramref name="index" /> inside its 64-bit word.
+    /// </summary>
+    /// <param name="index">The position or block to locate.</param>
+    /// <returns>The bit index, from 0 to 63, of <paramref name="index" /> inside its word.</returns>
+    /// <remarks>
+    ///     Time complexity - O(1)
+    ///     Space complexity - O(1)
+    /// </remarks>
+    private static int GetBitIndex(int index)
+    {
+        return index & BitIndexMask;
+    }
+
+    /// <summary>
+    ///     Sets the bit at <paramref name="bitIndex" /> in <paramref name="bits" />.
+    /// </summary>
+    /// <param name="bits">The word to update.</param>
+    /// <param name="bitIndex">The index of the bit to set.</param>
+    /// <remarks>
+    ///     Time complexity - O(1)
+    ///     Space complexity - O(1)
+    /// </remarks>
+    private static void SetBit(ref ulong bits, int bitIndex)
+    {
+        bits |= 1UL << bitIndex;
+    }
+
+    /// <summary>
+    ///     Checks whether the bit at <paramref name="bitIndex" /> is set in <paramref name="bits" />.
+    /// </summary>
+    /// <param name="bits">The word to inspect.</param>
+    /// <param name="bitIndex">The index of the bit to check.</param>
+    /// <returns><see langword="true" /> if the bit is set; otherwise, <see langword="false" />.</returns>
+    /// <remarks>
+    ///     Time complexity - O(1)
+    ///     Space complexity - O(1)
+    /// </remarks>
+    private static bool IsBitSet(ulong bits, int bitIndex)
+    {
+        var bit = (bits >> bitIndex) & 1;
+
+        return bit == 1;
+    }
+
+    /// <summary>
+    ///     Counts the set bits of <paramref name="bits" /> below <paramref name="bitIndex" />.
+    /// </summary>
+    /// <param name="bits">The word to inspect.</param>
+    /// <param name="bitIndex">The exclusive upper bit index.</param>
+    /// <returns>The number of set bits at indices less than <paramref name="bitIndex" />.</returns>
+    /// <remarks>
+    ///     Time complexity - O(1)
+    ///     Space complexity - O(1)
+    /// </remarks>
+    private static int CountLowerBits(ulong bits, int bitIndex)
+    {
+        var lowerBitsMask = (1UL << bitIndex) - 1;
+
+        return BitOperations.PopCount(bits & lowerBitsMask);
     }
 }
