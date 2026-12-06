@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/6/2026 - 3:33:53 PM
-  Coverage date: 12/6/2026 - 3:32:33 PM - 12/6/2026 - 3:33:33 PM
+  Generated on: 12/6/2026 - 8:30:59 PM
+  Coverage date: 12/6/2026 - 8:29:42 PM - 12/6/2026 - 8:30:50 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1520
-  Files: 1520
+  Classes: 1522
+  Files: 1522
   Line coverage: 100%
-  Covered lines: 37745
+  Covered lines: 37770
   Uncovered lines: 0
-  Coverable lines: 37745
-  Total lines: 92337
-  Branch coverage: 99.9% (13154 of 13156)
-  Covered branches: 13154
-  Total branches: 13156
-  Method coverage: 100% (2417 of 2417)
-  Full method coverage: 100% (2417 of 2417)
-  Covered methods: 2417
-  Fully covered methods: 2417
-  Total methods: 2417
+  Coverable lines: 37770
+  Total lines: 92430
+  Branch coverage: 99.9% (13162 of 13164)
+  Covered branches: 13162
+  Total branches: 13164
+  Method coverage: 100% (2421 of 2421)
+  Full method coverage: 100% (2421 of 2421)
+  Covered methods: 2421
+  Fully covered methods: 2421
+  Total methods: 2421
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1074,6 +1074,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.NumberOfZeroFilledSubarrays.NumberOfZeroFilledSubarraysCounting                                                                          100%
   LeetCode.Algorithms.OneBitAndTwoBitCharacters.OneBitAndTwoBitCharactersIterative                                                                             100%
   LeetCode.Algorithms.OnesAndZeroes.OnesAndZeroesDynamicProgramming                                                                                            100%
+  LeetCode.Algorithms.OnlineStockSpan.StockSpannerArray                                                                                                        100%
+  LeetCode.Algorithms.OnlineStockSpan.StockSpannerStack                                                                                                        100%
   LeetCode.Algorithms.OpenTheLock.OpenTheLockBreadthFirstSearch                                                                                                100%
   LeetCode.Algorithms.PacificAtlanticWaterFlow.PacificAtlanticWaterFlowDepthFirstSearch                                                                        100%
   LeetCode.Algorithms.PalindromeLinkedList.PalindromeLinkedListSlowFastPointers                                                                                100%
