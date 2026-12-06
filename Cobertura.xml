@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE coverage SYSTEM "http://cobertura.sourceforge.net/xml/coverage-04.dtd">
-<coverage line-rate="1" branch-rate="0.9998470246290347" lines-covered="37426" lines-valid="37426" branches-covered="13072" branches-valid="13074" complexity="13537" version="0" timestamp="1796553865">
+<coverage line-rate="1" branch-rate="0.9998475842097241" lines-covered="37556" lines-valid="37556" branches-covered="13120" branches-valid="13122" complexity="13589" version="0" timestamp="1796556232">
   <sources>
     <source>D:/a/LeetCode-CS/LeetCode-CS/source/LeetCode.Core/Models/</source>
     <source>D:/a/LeetCode-CS/LeetCode-CS/source/</source>
   </sources>
   <packages>
-    <package name="LeetCode" line-rate="1" branch-rate="0.9998461064943059" complexity="13454">
+    <package name="LeetCode" line-rate="1" branch-rate="0.9998466727997547" complexity="13506">
       <classes>
         <class name="LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray" filename="D:\a\LeetCode-CS\LeetCode-CS\source\LeetCode\Algorithms\AbsoluteDifferenceBetweenMaximumAndMinimumKElements\AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray.cs" line-rate="1" branch-rate="1" complexity="10">
           <methods>
@@ -36098,6 +36098,332 @@
             <line number="95" hits="68" branch="false" />
           </lines>
         </class>
+        <class name="LeetCode.Algorithms.ImplementMagicDictionary.ImplementMagicDictionaryBruteForce" filename="D:\a\LeetCode-CS\LeetCode-CS\source\LeetCode\Algorithms\ImplementMagicDictionary\ImplementMagicDictionaryBruteForce.cs" line-rate="1" branch-rate="1" complexity="17">
+          <methods>
+            <method name="BuildDict" signature="(System.String[])" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="30" hits="22" branch="false" />
+                <line number="31" hits="22" branch="false" />
+                <line number="33" hits="126" branch="true" condition-coverage="100% (2/2)" />
+                <line number="34" hits="41" branch="false" />
+                <line number="35" hits="41" branch="false" />
+                <line number="36" hits="41" branch="true" condition-coverage="100% (2/2)" />
+                <line number="38" hits="41" branch="false" />
+                <line number="39" hits="41" branch="false" />
+                <line number="40" hits="22" branch="false" />
+              </lines>
+            </method>
+            <method name="Search" signature="(System.String)" line-rate="1" branch-rate="1" complexity="12">
+              <lines>
+                <line number="48" hits="105" branch="false" />
+                <line number="49" hits="105" branch="false" />
+                <line number="50" hits="105" branch="false" />
+                <line number="52" hits="105" branch="true" condition-coverage="100% (2/2)" />
+                <line number="53" hits="14" branch="false" />
+                <line number="54" hits="14" branch="false" />
+                <line number="57" hits="310" branch="true" condition-coverage="100% (2/2)" />
+                <line number="58" hits="128" branch="false" />
+                <line number="59" hits="128" branch="false" />
+                <line number="60" hits="128" branch="false" />
+                <line number="62" hits="1154" branch="true" condition-coverage="100% (4/4)" />
+                <line number="63" hits="449" branch="false" />
+                <line number="64" hits="449" branch="false" />
+                <line number="65" hits="449" branch="false" />
+                <line number="67" hits="449" branch="true" condition-coverage="100% (2/2)" />
+                <line number="68" hits="303" branch="false" />
+                <line number="69" hits="303" branch="false" />
+                <line number="72" hits="146" branch="false" />
+                <line number="73" hits="146" branch="false" />
+                <line number="75" hits="128" branch="true" condition-coverage="100% (2/2)" />
+                <line number="76" hits="64" branch="false" />
+                <line number="77" hits="64" branch="false" />
+                <line number="79" hits="64" branch="false" />
+                <line number="81" hits="27" branch="false" />
+                <line number="82" hits="105" branch="false" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="22" hits="22" branch="false" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="22" hits="22" branch="false" />
+            <line number="30" hits="22" branch="false" />
+            <line number="31" hits="22" branch="false" />
+            <line number="33" hits="126" branch="true" condition-coverage="100% (2/2)" />
+            <line number="34" hits="41" branch="false" />
+            <line number="35" hits="41" branch="false" />
+            <line number="36" hits="41" branch="true" condition-coverage="100% (2/2)" />
+            <line number="38" hits="41" branch="false" />
+            <line number="39" hits="41" branch="false" />
+            <line number="40" hits="22" branch="false" />
+            <line number="48" hits="105" branch="false" />
+            <line number="49" hits="105" branch="false" />
+            <line number="50" hits="105" branch="false" />
+            <line number="52" hits="105" branch="true" condition-coverage="100% (2/2)" />
+            <line number="53" hits="14" branch="false" />
+            <line number="54" hits="14" branch="false" />
+            <line number="57" hits="310" branch="true" condition-coverage="100% (2/2)" />
+            <line number="58" hits="128" branch="false" />
+            <line number="59" hits="128" branch="false" />
+            <line number="60" hits="128" branch="false" />
+            <line number="62" hits="1154" branch="true" condition-coverage="100% (4/4)" />
+            <line number="63" hits="449" branch="false" />
+            <line number="64" hits="449" branch="false" />
+            <line number="65" hits="449" branch="false" />
+            <line number="67" hits="449" branch="true" condition-coverage="100% (2/2)" />
+            <line number="68" hits="303" branch="false" />
+            <line number="69" hits="303" branch="false" />
+            <line number="72" hits="146" branch="false" />
+            <line number="73" hits="146" branch="false" />
+            <line number="75" hits="128" branch="true" condition-coverage="100% (2/2)" />
+            <line number="76" hits="64" branch="false" />
+            <line number="77" hits="64" branch="false" />
+            <line number="79" hits="64" branch="false" />
+            <line number="81" hits="27" branch="false" />
+            <line number="82" hits="105" branch="false" />
+          </lines>
+        </class>
+        <class name="LeetCode.Algorithms.ImplementMagicDictionary.ImplementMagicDictionaryDictionary" filename="D:\a\LeetCode-CS\LeetCode-CS\source\LeetCode\Algorithms\ImplementMagicDictionary\ImplementMagicDictionaryDictionary.cs" line-rate="1" branch-rate="1" complexity="13">
+          <methods>
+            <method name="BuildDict" signature="(System.String[])" line-rate="1" branch-rate="1" complexity="6">
+              <lines>
+                <line number="36" hits="22" branch="false" />
+                <line number="37" hits="22" branch="false" />
+                <line number="38" hits="22" branch="false" />
+                <line number="40" hits="22" branch="false" />
+                <line number="42" hits="126" branch="true" condition-coverage="100% (2/2)" />
+                <line number="43" hits="41" branch="false" />
+                <line number="44" hits="41" branch="false" />
+                <line number="45" hits="41" branch="false" />
+                <line number="46" hits="41" branch="false" />
+                <line number="48" hits="41" branch="false" />
+                <line number="50" hits="412" branch="true" condition-coverage="100% (2/2)" />
+                <line number="51" hits="165" branch="false" />
+                <line number="52" hits="165" branch="false" />
+                <line number="54" hits="165" branch="false" />
+                <line number="56" hits="165" branch="false" />
+                <line number="58" hits="165" branch="false" />
+                <line number="60" hits="165" branch="true" condition-coverage="100% (2/2)" />
+                <line number="61" hits="165" branch="false" />
+                <line number="62" hits="41" branch="false" />
+                <line number="63" hits="22" branch="false" />
+              </lines>
+            </method>
+            <method name="Search" signature="(System.String)" line-rate="1" branch-rate="1" complexity="6">
+              <lines>
+                <line number="71" hits="105" branch="false" />
+                <line number="72" hits="105" branch="false" />
+                <line number="73" hits="105" branch="false" />
+                <line number="75" hits="105" branch="false" />
+                <line number="77" hits="105" branch="false" />
+                <line number="79" hits="766" branch="true" condition-coverage="100% (2/2)" />
+                <line number="80" hits="342" branch="false" />
+                <line number="81" hits="342" branch="false" />
+                <line number="83" hits="342" branch="false" />
+                <line number="85" hits="342" branch="false" />
+                <line number="87" hits="342" branch="false" />
+                <line number="89" hits="342" branch="true" condition-coverage="100% (2/2)" />
+                <line number="90" hits="199" branch="false" />
+                <line number="91" hits="199" branch="false" />
+                <line number="94" hits="143" branch="true" condition-coverage="100% (2/2)" />
+                <line number="95" hits="79" branch="false" />
+                <line number="96" hits="79" branch="false" />
+                <line number="99" hits="64" branch="false" />
+                <line number="102" hits="41" branch="false" />
+                <line number="103" hits="105" branch="false" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="28" hits="22" branch="false" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="28" hits="22" branch="false" />
+            <line number="36" hits="22" branch="false" />
+            <line number="37" hits="22" branch="false" />
+            <line number="38" hits="22" branch="false" />
+            <line number="40" hits="22" branch="false" />
+            <line number="42" hits="126" branch="true" condition-coverage="100% (2/2)" />
+            <line number="43" hits="41" branch="false" />
+            <line number="44" hits="41" branch="false" />
+            <line number="45" hits="41" branch="false" />
+            <line number="46" hits="41" branch="false" />
+            <line number="48" hits="41" branch="false" />
+            <line number="50" hits="412" branch="true" condition-coverage="100% (2/2)" />
+            <line number="51" hits="165" branch="false" />
+            <line number="52" hits="165" branch="false" />
+            <line number="54" hits="165" branch="false" />
+            <line number="56" hits="165" branch="false" />
+            <line number="58" hits="165" branch="false" />
+            <line number="60" hits="165" branch="true" condition-coverage="100% (2/2)" />
+            <line number="61" hits="165" branch="false" />
+            <line number="62" hits="41" branch="false" />
+            <line number="63" hits="22" branch="false" />
+            <line number="71" hits="105" branch="false" />
+            <line number="72" hits="105" branch="false" />
+            <line number="73" hits="105" branch="false" />
+            <line number="75" hits="105" branch="false" />
+            <line number="77" hits="105" branch="false" />
+            <line number="79" hits="766" branch="true" condition-coverage="100% (2/2)" />
+            <line number="80" hits="342" branch="false" />
+            <line number="81" hits="342" branch="false" />
+            <line number="83" hits="342" branch="false" />
+            <line number="85" hits="342" branch="false" />
+            <line number="87" hits="342" branch="false" />
+            <line number="89" hits="342" branch="true" condition-coverage="100% (2/2)" />
+            <line number="90" hits="199" branch="false" />
+            <line number="91" hits="199" branch="false" />
+            <line number="94" hits="143" branch="true" condition-coverage="100% (2/2)" />
+            <line number="95" hits="79" branch="false" />
+            <line number="96" hits="79" branch="false" />
+            <line number="99" hits="64" branch="false" />
+            <line number="102" hits="41" branch="false" />
+            <line number="103" hits="105" branch="false" />
+          </lines>
+        </class>
+        <class name="LeetCode.Algorithms.ImplementMagicDictionary.ImplementMagicDictionaryTrie" filename="D:\a\LeetCode-CS\LeetCode-CS\source\LeetCode\Algorithms\ImplementMagicDictionary\ImplementMagicDictionaryTrie.cs" line-rate="1" branch-rate="1" complexity="22">
+          <methods>
+            <method name="BuildDict" signature="(System.String[])" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="30" hits="22" branch="false" />
+                <line number="31" hits="22" branch="false" />
+                <line number="33" hits="126" branch="true" condition-coverage="100% (2/2)" />
+                <line number="34" hits="41" branch="false" />
+                <line number="35" hits="41" branch="false" />
+                <line number="37" hits="41" branch="false" />
+                <line number="38" hits="41" branch="false" />
+                <line number="39" hits="22" branch="false" />
+              </lines>
+            </method>
+            <method name="Search" signature="(System.String)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="47" hits="105" branch="false" />
+                <line number="48" hits="105" branch="false" />
+                <line number="49" hits="105" branch="false" />
+              </lines>
+            </method>
+            <method name="Insert" signature="(System.String)" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="60" hits="41" branch="false" />
+                <line number="61" hits="41" branch="false" />
+                <line number="63" hits="412" branch="true" condition-coverage="100% (2/2)" />
+                <line number="64" hits="165" branch="false" />
+                <line number="65" hits="165" branch="false" />
+                <line number="67" hits="165" branch="true" condition-coverage="100% (2/2)" />
+                <line number="68" hits="165" branch="false" />
+                <line number="70" hits="41" branch="false" />
+                <line number="71" hits="41" branch="false" />
+              </lines>
+            </method>
+            <method name="SearchWithOneChange" signature="(LeetCode.Algorithms.ImplementMagicDictionary.ImplementMagicDictionaryTrie/Node,System.String,System.Int32)" line-rate="1" branch-rate="1" complexity="10">
+              <lines>
+                <line number="89" hits="348" branch="false" />
+                <line number="90" hits="348" branch="true" condition-coverage="100% (2/2)" />
+                <line number="91" hits="27" branch="false" />
+                <line number="92" hits="27" branch="false" />
+                <line number="95" hits="321" branch="false" />
+                <line number="96" hits="321" branch="false" />
+                <line number="98" hits="10884" branch="true" condition-coverage="100% (2/2)" />
+                <line number="99" hits="5283" branch="false" />
+                <line number="100" hits="5283" branch="false" />
+                <line number="102" hits="5283" branch="true" condition-coverage="100% (2/2)" />
+                <line number="103" hits="4934" branch="false" />
+                <line number="104" hits="4934" branch="false" />
+                <line number="107" hits="349" branch="true" condition-coverage="100% (2/2)" />
+                <line number="108" hits="349" branch="false" />
+                <line number="109" hits="349" branch="false" />
+                <line number="111" hits="349" branch="true" condition-coverage="100% (2/2)" />
+                <line number="112" hits="162" branch="false" />
+                <line number="113" hits="162" branch="false" />
+                <line number="115" hits="187" branch="false" />
+                <line number="117" hits="159" branch="false" />
+                <line number="118" hits="348" branch="false" />
+              </lines>
+            </method>
+            <method name="SearchExactly" signature="(LeetCode.Algorithms.ImplementMagicDictionary.ImplementMagicDictionaryTrie/Node,System.String,System.Int32)" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="135" hits="106" branch="false" />
+                <line number="136" hits="106" branch="false" />
+                <line number="138" hits="434" branch="true" condition-coverage="100% (2/2)" />
+                <line number="139" hits="150" branch="false" />
+                <line number="140" hits="150" branch="false" />
+                <line number="142" hits="150" branch="false" />
+                <line number="144" hits="150" branch="true" condition-coverage="100% (2/2)" />
+                <line number="145" hits="39" branch="false" />
+                <line number="146" hits="39" branch="false" />
+                <line number="148" hits="111" branch="false" />
+                <line number="150" hits="67" branch="false" />
+                <line number="151" hits="106" branch="false" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="22" hits="22" branch="false" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="22" hits="22" branch="false" />
+            <line number="30" hits="22" branch="false" />
+            <line number="31" hits="22" branch="false" />
+            <line number="33" hits="126" branch="true" condition-coverage="100% (2/2)" />
+            <line number="34" hits="41" branch="false" />
+            <line number="35" hits="41" branch="false" />
+            <line number="37" hits="41" branch="false" />
+            <line number="38" hits="41" branch="false" />
+            <line number="39" hits="22" branch="false" />
+            <line number="47" hits="105" branch="false" />
+            <line number="48" hits="105" branch="false" />
+            <line number="49" hits="105" branch="false" />
+            <line number="60" hits="41" branch="false" />
+            <line number="61" hits="41" branch="false" />
+            <line number="63" hits="412" branch="true" condition-coverage="100% (2/2)" />
+            <line number="64" hits="165" branch="false" />
+            <line number="65" hits="165" branch="false" />
+            <line number="67" hits="165" branch="true" condition-coverage="100% (2/2)" />
+            <line number="68" hits="165" branch="false" />
+            <line number="70" hits="41" branch="false" />
+            <line number="71" hits="41" branch="false" />
+            <line number="89" hits="348" branch="false" />
+            <line number="90" hits="348" branch="true" condition-coverage="100% (2/2)" />
+            <line number="91" hits="27" branch="false" />
+            <line number="92" hits="27" branch="false" />
+            <line number="95" hits="321" branch="false" />
+            <line number="96" hits="321" branch="false" />
+            <line number="98" hits="10884" branch="true" condition-coverage="100% (2/2)" />
+            <line number="99" hits="5283" branch="false" />
+            <line number="100" hits="5283" branch="false" />
+            <line number="102" hits="5283" branch="true" condition-coverage="100% (2/2)" />
+            <line number="103" hits="4934" branch="false" />
+            <line number="104" hits="4934" branch="false" />
+            <line number="107" hits="349" branch="true" condition-coverage="100% (2/2)" />
+            <line number="108" hits="349" branch="false" />
+            <line number="109" hits="349" branch="false" />
+            <line number="111" hits="349" branch="true" condition-coverage="100% (2/2)" />
+            <line number="112" hits="162" branch="false" />
+            <line number="113" hits="162" branch="false" />
+            <line number="115" hits="187" branch="false" />
+            <line number="117" hits="159" branch="false" />
+            <line number="118" hits="348" branch="false" />
+            <line number="135" hits="106" branch="false" />
+            <line number="136" hits="106" branch="false" />
+            <line number="138" hits="434" branch="true" condition-coverage="100% (2/2)" />
+            <line number="139" hits="150" branch="false" />
+            <line number="140" hits="150" branch="false" />
+            <line number="142" hits="150" branch="false" />
+            <line number="144" hits="150" branch="true" condition-coverage="100% (2/2)" />
+            <line number="145" hits="39" branch="false" />
+            <line number="146" hits="39" branch="false" />
+            <line number="148" hits="111" branch="false" />
+            <line number="150" hits="67" branch="false" />
+            <line number="151" hits="106" branch="false" />
+          </lines>
+        </class>
         <class name="LeetCode.Algorithms.ImplementQueueUsingStacks.ImplementQueueUsingStacksAmortized" filename="D:\a\LeetCode-CS\LeetCode-CS\source\LeetCode\Algorithms\ImplementQueueUsingStacks\ImplementQueueUsingStacksAmortized.cs" line-rate="1" branch-rate="1" complexity="12">
           <methods>
             <method name="Push" signature="(System.Int32)" line-rate="1" branch-rate="1" complexity="1">
@@ -68970,9 +69296,9 @@
                 <line number="48" hits="64" branch="false" />
                 <line number="51" hits="93" branch="false" />
                 <line number="53" hits="93" branch="true" condition-coverage="100% (2/2)" />
-                <line number="54" hits="53" branch="false" />
-                <line number="55" hits="53" branch="false" />
-                <line number="56" hits="53" branch="false" />
+                <line number="54" hits="61" branch="false" />
+                <line number="55" hits="61" branch="false" />
+                <line number="56" hits="61" branch="false" />
                 <line number="57" hits="93" branch="false" />
                 <line number="59" hits="32" branch="false" />
                 <line number="60" hits="32" branch="false" />
@@ -69008,9 +69334,9 @@
             <line number="48" hits="64" branch="false" />
             <line number="51" hits="93" branch="false" />
             <line number="53" hits="93" branch="true" condition-coverage="100% (2/2)" />
-            <line number="54" hits="53" branch="false" />
-            <line number="55" hits="53" branch="false" />
-            <line number="56" hits="53" branch="false" />
+            <line number="54" hits="61" branch="false" />
+            <line number="55" hits="61" branch="false" />
+            <line number="56" hits="61" branch="false" />
             <line number="57" hits="93" branch="false" />
             <line number="59" hits="32" branch="false" />
             <line number="60" hits="32" branch="false" />
@@ -92430,18 +92756,18 @@
                 <line number="34" hits="26" branch="false" />
                 <line number="35" hits="26" branch="false" />
                 <line number="36" hits="166" branch="true" condition-coverage="100% (2/2)" />
-                <line number="37" hits="159" branch="false" />
-                <line number="38" hits="343" branch="true" condition-coverage="100% (4/4)" />
-                <line number="39" hits="203" branch="false" />
-                <line number="40" hits="203" branch="false" />
-                <line number="42" hits="203" branch="true" condition-coverage="100% (2/2)" />
-                <line number="43" hits="19" branch="false" />
-                <line number="44" hits="19" branch="false" />
-                <line number="46" hits="184" branch="false" />
+                <line number="37" hits="161" branch="false" />
+                <line number="38" hits="352" branch="true" condition-coverage="100% (4/4)" />
+                <line number="39" hits="212" branch="false" />
+                <line number="40" hits="212" branch="false" />
+                <line number="42" hits="212" branch="true" condition-coverage="100% (2/2)" />
+                <line number="43" hits="21" branch="false" />
+                <line number="44" hits="21" branch="false" />
+                <line number="46" hits="191" branch="false" />
                 <line number="48" hits="140" branch="false" />
                 <line number="50" hits="140" branch="false" />
                 <line number="51" hits="140" branch="false" />
-                <line number="52" hits="7" branch="false" />
+                <line number="52" hits="5" branch="false" />
                 <line number="53" hits="26" branch="false" />
               </lines>
             </method>
@@ -92452,13 +92778,13 @@
                 <line number="64" hits="26" branch="false" />
                 <line number="65" hits="97" branch="true" condition-coverage="100% (2/2)" />
                 <line number="66" hits="87" branch="false" />
-                <line number="67" hits="253" branch="true" condition-coverage="100% (4/4)" />
-                <line number="68" hits="182" branch="false" />
-                <line number="69" hits="182" branch="false" />
-                <line number="71" hits="182" branch="true" condition-coverage="100% (2/2)" />
+                <line number="67" hits="245" branch="true" condition-coverage="100% (4/4)" />
+                <line number="68" hits="174" branch="false" />
+                <line number="69" hits="174" branch="false" />
+                <line number="71" hits="174" branch="true" condition-coverage="100% (2/2)" />
                 <line number="72" hits="16" branch="false" />
                 <line number="73" hits="16" branch="false" />
-                <line number="75" hits="166" branch="false" />
+                <line number="75" hits="158" branch="false" />
                 <line number="77" hits="71" branch="false" />
                 <line number="79" hits="71" branch="false" />
                 <line number="80" hits="71" branch="false" />
@@ -92473,13 +92799,13 @@
                 <line number="93" hits="26" branch="false" />
                 <line number="94" hits="51" branch="true" condition-coverage="100% (2/2)" />
                 <line number="95" hits="36" branch="false" />
-                <line number="96" hits="159" branch="true" condition-coverage="100% (4/4)" />
-                <line number="97" hits="134" branch="false" />
-                <line number="98" hits="134" branch="false" />
-                <line number="100" hits="134" branch="true" condition-coverage="100% (2/2)" />
+                <line number="96" hits="139" branch="true" condition-coverage="100% (4/4)" />
+                <line number="97" hits="114" branch="false" />
+                <line number="98" hits="114" branch="false" />
+                <line number="100" hits="114" branch="true" condition-coverage="100% (2/2)" />
                 <line number="101" hits="11" branch="false" />
                 <line number="102" hits="11" branch="false" />
-                <line number="104" hits="123" branch="false" />
+                <line number="104" hits="103" branch="false" />
                 <line number="106" hits="25" branch="false" />
                 <line number="108" hits="25" branch="false" />
                 <line number="109" hits="25" branch="false" />
@@ -92494,13 +92820,13 @@
                 <line number="122" hits="26" branch="false" />
                 <line number="123" hits="310" branch="true" condition-coverage="100% (2/2)" />
                 <line number="124" hits="299" branch="false" />
-                <line number="125" hits="488" branch="true" condition-coverage="100% (4/4)" />
-                <line number="126" hits="204" branch="false" />
-                <line number="127" hits="204" branch="false" />
-                <line number="129" hits="204" branch="true" condition-coverage="100% (2/2)" />
+                <line number="125" hits="498" branch="true" condition-coverage="100% (4/4)" />
+                <line number="126" hits="214" branch="false" />
+                <line number="127" hits="214" branch="false" />
+                <line number="129" hits="214" branch="true" condition-coverage="100% (2/2)" />
                 <line number="130" hits="15" branch="false" />
                 <line number="131" hits="15" branch="false" />
-                <line number="133" hits="189" branch="false" />
+                <line number="133" hits="199" branch="false" />
                 <line number="135" hits="284" branch="false" />
                 <line number="137" hits="284" branch="false" />
                 <line number="138" hits="284" branch="false" />
@@ -92538,31 +92864,31 @@
             <line number="34" hits="26" branch="false" />
             <line number="35" hits="26" branch="false" />
             <line number="36" hits="166" branch="true" condition-coverage="100% (2/2)" />
-            <line number="37" hits="159" branch="false" />
-            <line number="38" hits="343" branch="true" condition-coverage="100% (4/4)" />
-            <line number="39" hits="203" branch="false" />
-            <line number="40" hits="203" branch="false" />
-            <line number="42" hits="203" branch="true" condition-coverage="100% (2/2)" />
-            <line number="43" hits="19" branch="false" />
-            <line number="44" hits="19" branch="false" />
-            <line number="46" hits="184" branch="false" />
+            <line number="37" hits="161" branch="false" />
+            <line number="38" hits="352" branch="true" condition-coverage="100% (4/4)" />
+            <line number="39" hits="212" branch="false" />
+            <line number="40" hits="212" branch="false" />
+            <line number="42" hits="212" branch="true" condition-coverage="100% (2/2)" />
+            <line number="43" hits="21" branch="false" />
+            <line number="44" hits="21" branch="false" />
+            <line number="46" hits="191" branch="false" />
             <line number="48" hits="140" branch="false" />
             <line number="50" hits="140" branch="false" />
             <line number="51" hits="140" branch="false" />
-            <line number="52" hits="7" branch="false" />
+            <line number="52" hits="5" branch="false" />
             <line number="53" hits="26" branch="false" />
             <line number="62" hits="26" branch="false" />
             <line number="63" hits="26" branch="false" />
             <line number="64" hits="26" branch="false" />
             <line number="65" hits="97" branch="true" condition-coverage="100% (2/2)" />
             <line number="66" hits="87" branch="false" />
-            <line number="67" hits="253" branch="true" condition-coverage="100% (4/4)" />
-            <line number="68" hits="182" branch="false" />
-            <line number="69" hits="182" branch="false" />
-            <line number="71" hits="182" branch="true" condition-coverage="100% (2/2)" />
+            <line number="67" hits="245" branch="true" condition-coverage="100% (4/4)" />
+            <line number="68" hits="174" branch="false" />
+            <line number="69" hits="174" branch="false" />
+            <line number="71" hits="174" branch="true" condition-coverage="100% (2/2)" />
             <line number="72" hits="16" branch="false" />
             <line number="73" hits="16" branch="false" />
-            <line number="75" hits="166" branch="false" />
+            <line number="75" hits="158" branch="false" />
             <line number="77" hits="71" branch="false" />
             <line number="79" hits="71" branch="false" />
             <line number="80" hits="71" branch="false" />
@@ -92573,13 +92899,13 @@
             <line number="93" hits="26" branch="false" />
             <line number="94" hits="51" branch="true" condition-coverage="100% (2/2)" />
             <line number="95" hits="36" branch="false" />
-            <line number="96" hits="159" branch="true" condition-coverage="100% (4/4)" />
-            <line number="97" hits="134" branch="false" />
-            <line number="98" hits="134" branch="false" />
-            <line number="100" hits="134" branch="true" condition-coverage="100% (2/2)" />
+            <line number="96" hits="139" branch="true" condition-coverage="100% (4/4)" />
+            <line number="97" hits="114" branch="false" />
+            <line number="98" hits="114" branch="false" />
+            <line number="100" hits="114" branch="true" condition-coverage="100% (2/2)" />
             <line number="101" hits="11" branch="false" />
             <line number="102" hits="11" branch="false" />
-            <line number="104" hits="123" branch="false" />
+            <line number="104" hits="103" branch="false" />
             <line number="106" hits="25" branch="false" />
             <line number="108" hits="25" branch="false" />
             <line number="109" hits="25" branch="false" />
@@ -92590,13 +92916,13 @@
             <line number="122" hits="26" branch="false" />
             <line number="123" hits="310" branch="true" condition-coverage="100% (2/2)" />
             <line number="124" hits="299" branch="false" />
-            <line number="125" hits="488" branch="true" condition-coverage="100% (4/4)" />
-            <line number="126" hits="204" branch="false" />
-            <line number="127" hits="204" branch="false" />
-            <line number="129" hits="204" branch="true" condition-coverage="100% (2/2)" />
+            <line number="125" hits="498" branch="true" condition-coverage="100% (4/4)" />
+            <line number="126" hits="214" branch="false" />
+            <line number="127" hits="214" branch="false" />
+            <line number="129" hits="214" branch="true" condition-coverage="100% (2/2)" />
             <line number="130" hits="15" branch="false" />
             <line number="131" hits="15" branch="false" />
-            <line number="133" hits="189" branch="false" />
+            <line number="133" hits="199" branch="false" />
             <line number="135" hits="284" branch="false" />
             <line number="137" hits="284" branch="false" />
             <line number="138" hits="284" branch="false" />
@@ -92731,10 +93057,10 @@
                 <line number="43" hits="6" branch="false" />
                 <line number="44" hits="6" branch="false" />
                 <line number="45" hits="6" branch="false" />
-                <line number="46" hits="10" branch="true" condition-coverage="100% (2/2)" />
-                <line number="47" hits="4" branch="false" />
-                <line number="48" hits="4" branch="false" />
-                <line number="49" hits="4" branch="false" />
+                <line number="46" hits="8" branch="true" condition-coverage="100% (2/2)" />
+                <line number="47" hits="2" branch="false" />
+                <line number="48" hits="2" branch="false" />
+                <line number="49" hits="2" branch="false" />
                 <line number="51" hits="6" branch="false" />
                 <line number="53" hits="6" branch="false" />
                 <line number="55" hits="6" branch="false" />
@@ -92747,10 +93073,10 @@
                 <line number="65" hits="6" branch="false" />
                 <line number="66" hits="6" branch="false" />
                 <line number="67" hits="6" branch="false" />
-                <line number="68" hits="14" branch="true" condition-coverage="100% (2/2)" />
-                <line number="69" hits="8" branch="false" />
-                <line number="70" hits="8" branch="false" />
-                <line number="71" hits="8" branch="false" />
+                <line number="68" hits="10" branch="true" condition-coverage="100% (2/2)" />
+                <line number="69" hits="4" branch="false" />
+                <line number="70" hits="4" branch="false" />
+                <line number="71" hits="4" branch="false" />
                 <line number="73" hits="6" branch="false" />
                 <line number="74" hits="6" branch="false" />
                 <line number="75" hits="6" branch="false" />
@@ -92777,10 +93103,10 @@
             <line number="43" hits="6" branch="false" />
             <line number="44" hits="6" branch="false" />
             <line number="45" hits="6" branch="false" />
-            <line number="46" hits="10" branch="true" condition-coverage="100% (2/2)" />
-            <line number="47" hits="4" branch="false" />
-            <line number="48" hits="4" branch="false" />
-            <line number="49" hits="4" branch="false" />
+            <line number="46" hits="8" branch="true" condition-coverage="100% (2/2)" />
+            <line number="47" hits="2" branch="false" />
+            <line number="48" hits="2" branch="false" />
+            <line number="49" hits="2" branch="false" />
             <line number="51" hits="6" branch="false" />
             <line number="53" hits="6" branch="false" />
             <line number="55" hits="6" branch="false" />
@@ -92789,10 +93115,10 @@
             <line number="65" hits="6" branch="false" />
             <line number="66" hits="6" branch="false" />
             <line number="67" hits="6" branch="false" />
-            <line number="68" hits="14" branch="true" condition-coverage="100% (2/2)" />
-            <line number="69" hits="8" branch="false" />
-            <line number="70" hits="8" branch="false" />
-            <line number="71" hits="8" branch="false" />
+            <line number="68" hits="10" branch="true" condition-coverage="100% (2/2)" />
+            <line number="69" hits="4" branch="false" />
+            <line number="70" hits="4" branch="false" />
+            <line number="71" hits="4" branch="false" />
             <line number="73" hits="6" branch="false" />
             <line number="74" hits="6" branch="false" />
             <line number="75" hits="6" branch="false" />
@@ -92915,10 +93241,10 @@
             <method name="Second" signature="(System.Action)" line-rate="1" branch-rate="1" complexity="2">
               <lines>
                 <line number="40" hits="6" branch="false" />
-                <line number="41" hits="171" branch="true" condition-coverage="100% (2/2)" />
-                <line number="42" hits="165" branch="false" />
-                <line number="43" hits="165" branch="false" />
-                <line number="44" hits="165" branch="false" />
+                <line number="41" hits="9" branch="true" condition-coverage="100% (2/2)" />
+                <line number="42" hits="3" branch="false" />
+                <line number="43" hits="3" branch="false" />
+                <line number="44" hits="3" branch="false" />
                 <line number="46" hits="6" branch="false" />
                 <line number="48" hits="6" branch="false" />
                 <line number="49" hits="6" branch="false" />
@@ -92927,10 +93253,10 @@
             <method name="Third" signature="(System.Action)" line-rate="1" branch-rate="1" complexity="2">
               <lines>
                 <line number="58" hits="6" branch="false" />
-                <line number="59" hits="173" branch="true" condition-coverage="100% (2/2)" />
-                <line number="60" hits="167" branch="false" />
-                <line number="61" hits="167" branch="false" />
-                <line number="62" hits="167" branch="false" />
+                <line number="59" hits="13" branch="true" condition-coverage="100% (2/2)" />
+                <line number="60" hits="7" branch="false" />
+                <line number="61" hits="7" branch="false" />
+                <line number="62" hits="7" branch="false" />
                 <line number="64" hits="6" branch="false" />
                 <line number="65" hits="6" branch="false" />
               </lines>
@@ -92942,18 +93268,18 @@
             <line number="30" hits="6" branch="false" />
             <line number="31" hits="6" branch="false" />
             <line number="40" hits="6" branch="false" />
-            <line number="41" hits="171" branch="true" condition-coverage="100% (2/2)" />
-            <line number="42" hits="165" branch="false" />
-            <line number="43" hits="165" branch="false" />
-            <line number="44" hits="165" branch="false" />
+            <line number="41" hits="9" branch="true" condition-coverage="100% (2/2)" />
+            <line number="42" hits="3" branch="false" />
+            <line number="43" hits="3" branch="false" />
+            <line number="44" hits="3" branch="false" />
             <line number="46" hits="6" branch="false" />
             <line number="48" hits="6" branch="false" />
             <line number="49" hits="6" branch="false" />
             <line number="58" hits="6" branch="false" />
-            <line number="59" hits="173" branch="true" condition-coverage="100% (2/2)" />
-            <line number="60" hits="167" branch="false" />
-            <line number="61" hits="167" branch="false" />
-            <line number="62" hits="167" branch="false" />
+            <line number="59" hits="13" branch="true" condition-coverage="100% (2/2)" />
+            <line number="60" hits="7" branch="false" />
+            <line number="61" hits="7" branch="false" />
+            <line number="62" hits="7" branch="false" />
             <line number="64" hits="6" branch="false" />
             <line number="65" hits="6" branch="false" />
           </lines>

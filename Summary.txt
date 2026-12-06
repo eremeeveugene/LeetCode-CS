@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/6/2026 - 10:44:25 AM
-  Coverage date: 12/6/2026 - 10:43:04 AM - 12/6/2026 - 10:44:18 AM
+  Generated on: 12/6/2026 - 11:23:52 AM
+  Coverage date: 12/6/2026 - 11:23:03 AM - 12/6/2026 - 11:23:46 AM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1514
-  Files: 1514
+  Classes: 1517
+  Files: 1517
   Line coverage: 100%
-  Covered lines: 37426
+  Covered lines: 37556
   Uncovered lines: 0
-  Coverable lines: 37426
-  Total lines: 91473
-  Branch coverage: 99.9% (13072 of 13074)
-  Covered branches: 13072
-  Total branches: 13074
-  Method coverage: 100% (2385 of 2385)
-  Full method coverage: 100% (2385 of 2385)
-  Covered methods: 2385
-  Fully covered methods: 2385
-  Total methods: 2385
+  Coverable lines: 37556
+  Total lines: 91819
+  Branch coverage: 99.9% (13120 of 13122)
+  Covered branches: 13120
+  Total branches: 13122
+  Method coverage: 100% (2397 of 2397)
+  Full method coverage: 100% (2397 of 2397)
+  Covered methods: 2397
+  Fully covered methods: 2397
+  Total methods: 2397
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -603,6 +603,9 @@ LeetCode                                                                        
   LeetCode.Algorithms.HowManyNumbersAreSmallerThanTheCurrentNumber.HowManyNumbersAreSmallerThanTheCurrentNumberBruteForce                                      100%
   LeetCode.Algorithms.HowManyNumbersAreSmallerThanTheCurrentNumber.HowManyNumbersAreSmallerThanTheCurrentNumberUsingSortingAndHashing                          100%
   LeetCode.Algorithms.ImageOverlap.ImageOverlapBitmask                                                                                                         100%
+  LeetCode.Algorithms.ImplementMagicDictionary.ImplementMagicDictionaryBruteForce                                                                              100%
+  LeetCode.Algorithms.ImplementMagicDictionary.ImplementMagicDictionaryDictionary                                                                              100%
+  LeetCode.Algorithms.ImplementMagicDictionary.ImplementMagicDictionaryTrie                                                                                    100%
   LeetCode.Algorithms.ImplementQueueUsingStacks.ImplementQueueUsingStacksAmortized                                                                             100%
   LeetCode.Algorithms.ImplementQueueUsingStacks.ImplementQueueUsingStacksTwoStacks                                                                             100%
   LeetCode.Algorithms.ImplementRouter.ImplementRouterDictionaryWithBinarySearch                                                                                100%
