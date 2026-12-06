@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/5/2026 - 8:47:35 PM
-  Coverage date: 12/5/2026 - 8:46:44 PM - 12/5/2026 - 8:47:27 PM
+  Generated on: 12/6/2026 - 10:44:25 AM
+  Coverage date: 12/6/2026 - 10:43:04 AM - 12/6/2026 - 10:44:18 AM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1513
-  Files: 1513
+  Classes: 1514
+  Files: 1514
   Line coverage: 100%
-  Covered lines: 37385
+  Covered lines: 37426
   Uncovered lines: 0
-  Coverable lines: 37385
-  Total lines: 91351
-  Branch coverage: 99.9% (13064 of 13066)
-  Covered branches: 13064
-  Total branches: 13066
-  Method coverage: 100% (2379 of 2379)
-  Full method coverage: 100% (2379 of 2379)
-  Covered methods: 2379
-  Fully covered methods: 2379
-  Total methods: 2379
+  Coverable lines: 37426
+  Total lines: 91473
+  Branch coverage: 99.9% (13072 of 13074)
+  Covered branches: 13072
+  Total branches: 13074
+  Method coverage: 100% (2385 of 2385)
+  Full method coverage: 100% (2385 of 2385)
+  Covered methods: 2385
+  Fully covered methods: 2385
+  Total methods: 2385
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -577,6 +577,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.FractionAdditionAndSubtraction.FractionAdditionAndSubtractionSimulation                                                                  100%
   LeetCode.Algorithms.FractionToRecurringDecimal.FractionToRecurringDecimalDictionary                                                                          100%
   LeetCode.Algorithms.FreedomTrail.FreedomTrailDynamicProgramming                                                                                              100%
+  LeetCode.Algorithms.FrequencyTracker.FrequencyTrackerDictionary                                                                                              100%
   LeetCode.Algorithms.FruitIntoBaskets.FruitIntoBasketsFrequencyDictionary                                                                                     100%
   LeetCode.Algorithms.FruitsIntoBaskets2.FruitsIntoBaskets2BruteForce                                                                                          100%
   LeetCode.Algorithms.FurthestPointFromOrigin.FurthestPointFromOriginGreedy                                                                                    100%
