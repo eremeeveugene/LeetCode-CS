@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/6/2026 - 8:30:59 PM
-  Coverage date: 12/6/2026 - 8:29:42 PM - 12/6/2026 - 8:30:50 PM
+  Generated on: 12/7/2026 - 10:00:42 PM
+  Coverage date: 12/7/2026 - 9:59:54 PM - 12/7/2026 - 10:00:34 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1522
-  Files: 1522
+  Classes: 1524
+  Files: 1524
   Line coverage: 100%
-  Covered lines: 37770
+  Covered lines: 37878
   Uncovered lines: 0
-  Coverable lines: 37770
-  Total lines: 92430
-  Branch coverage: 99.9% (13162 of 13164)
-  Covered branches: 13162
-  Total branches: 13164
-  Method coverage: 100% (2421 of 2421)
-  Full method coverage: 100% (2421 of 2421)
-  Covered methods: 2421
-  Fully covered methods: 2421
-  Total methods: 2421
+  Coverable lines: 37878
+  Total lines: 92732
+  Branch coverage: 99.9% (13189 of 13192)
+  Covered branches: 13189
+  Total branches: 13192
+  Method coverage: 100% (2431 of 2431)
+  Full method coverage: 100% (2431 of 2431)
+  Covered methods: 2431
+  Fully covered methods: 2431
+  Total methods: 2431
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1271,6 +1271,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.SeparateTheDigitsInAnArray.SeparateTheDigitsInAnArraySimulation                                                                          100%
   LeetCode.Algorithms.SeparateTheDigitsInAnArray.SeparateTheDigitsInAnArrayTwoPassWithPreallocatedBuffer                                                       100%
   LeetCode.Algorithms.SequentialDigits.SequentialDigitsEnumeration                                                                                             100%
+  LeetCode.Algorithms.SerializeAndDeserializeBST.SerializeAndDeserializeBSTDepthFirstSearch                                                                    100%
+  LeetCode.Algorithms.SerializeAndDeserializeBST.SerializeAndDeserializeBSTStack                                                                               100%
   LeetCode.Algorithms.SetIntersectionSizeAtLeastTwo.SetIntersectionSizeAtLeastTwoGreedy                                                                        100%
   LeetCode.Algorithms.SetMatrixZeroes.SetMatrixZeroesArrayMarkers                                                                                              100%
   LeetCode.Algorithms.SetMatrixZeroes.SetMatrixZeroesInPlace                                                                                                   100%
