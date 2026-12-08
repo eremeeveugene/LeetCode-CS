@@ -1068,6 +1068,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [4102. Count Valid Substrings I](https://leetcode.com/problems/count-valid-substrings-i/description/)
 - [4111. Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/description/)
 - [4120. Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/description/)
+- [4130. Time Needed to Receive Candy](https://leetcode.com/problems/time-needed-to-receive-candy/description/)
 
   </p>
 </details>
