@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/7/2026 - 10:00:42 PM
-  Coverage date: 12/7/2026 - 9:59:54 PM - 12/7/2026 - 10:00:34 PM
+  Generated on: 12/8/2026 - 3:45:57 PM
+  Coverage date: 12/8/2026 - 3:44:53 PM - 12/8/2026 - 3:45:47 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1524
-  Files: 1524
+  Classes: 1526
+  Files: 1526
   Line coverage: 100%
-  Covered lines: 37878
+  Covered lines: 37931
   Uncovered lines: 0
-  Coverable lines: 37878
-  Total lines: 92732
-  Branch coverage: 99.9% (13189 of 13192)
-  Covered branches: 13189
-  Total branches: 13192
-  Method coverage: 100% (2431 of 2431)
-  Full method coverage: 100% (2431 of 2431)
-  Covered methods: 2431
-  Fully covered methods: 2431
-  Total methods: 2431
+  Coverable lines: 37931
+  Total lines: 92885
+  Branch coverage: 99.9% (13207 of 13210)
+  Covered branches: 13207
+  Total branches: 13210
+  Method coverage: 100% (2435 of 2435)
+  Full method coverage: 100% (2435 of 2435)
+  Covered methods: 2435
+  Fully covered methods: 2435
+  Total methods: 2435
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1209,6 +1209,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.RescheduleMeetingsForMaximumFreeTime1.RescheduleMeetingsForMaximumFreeTime1Greedy                                                        100%
   LeetCode.Algorithms.RestoreFinishingOrder.RestoreFinishingOrderHashSet                                                                                       100%
   LeetCode.Algorithms.RestoreFinishingOrder.RestoreFinishingOrderLookup                                                                                        100%
+  LeetCode.Algorithms.ResultingStringAfterAdjacentRemovals.ResultingStringAfterAdjacentRemovalsSpan                                                            100%
+  LeetCode.Algorithms.ResultingStringAfterAdjacentRemovals.ResultingStringAfterAdjacentRemovalsStack                                                           100%
   LeetCode.Algorithms.RevealCardsInIncreasingOrder.RevealCardsInIncreasingOrderQueue                                                                           100%
   LeetCode.Algorithms.ReverseBits.ReverseBitsDivideAndConquer                                                                                                  100%
   LeetCode.Algorithms.ReverseBits.ReverseBitsIterative                                                                                                         100%
