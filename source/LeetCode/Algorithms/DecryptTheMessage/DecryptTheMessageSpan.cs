@@ -19,7 +19,6 @@ public sealed class DecryptTheMessageSpan : IDecryptTheMessage
     private const byte AlphabetLength = LastLetter - FirstLetter + 1;
     private const char FirstDigit = '0';
     private const int DecimalBase = 10;
-    private const char KeySeparator = '#';
     private const char Space = ' ';
 
     /// <inheritdoc />
@@ -41,25 +40,15 @@ public sealed class DecryptTheMessageSpan : IDecryptTheMessage
         {
             var c = s[i];
 
-            switch (c)
+            var isLetter = char.IsAsciiLetterLower(c);
+
+            if (isLetter)
             {
-                case KeySeparator:
-                    continue;
-                case Space:
-                    {
-                        var word = decryptedMessage[wordStartIndex..writeIndex];
+                decryptedMessage[writeIndex] = c;
 
-                        DecryptWord(word, shift);
+                writeIndex++;
 
-                        decryptedMessage[writeIndex] = Space;
-
-                        writeIndex++;
-
-                        wordStartIndex = writeIndex;
-                        shift = 0;
-
-                        continue;
-                    }
+                continue;
             }
 
             var isDigit = char.IsAsciiDigit(c);
@@ -73,9 +62,19 @@ public sealed class DecryptTheMessageSpan : IDecryptTheMessage
                 continue;
             }
 
-            decryptedMessage[writeIndex] = c;
+            if (c == Space)
+            {
+                var word = decryptedMessage[wordStartIndex..writeIndex];
 
-            writeIndex++;
+                DecryptWord(word, shift);
+
+                decryptedMessage[writeIndex] = Space;
+
+                writeIndex++;
+
+                wordStartIndex = writeIndex;
+                shift = 0;
+            }
         }
 
         var lastWord = decryptedMessage[wordStartIndex..writeIndex];
