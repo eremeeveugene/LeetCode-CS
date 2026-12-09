@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/8/2026 - 3:45:57 PM
-  Coverage date: 12/8/2026 - 3:44:53 PM - 12/8/2026 - 3:45:47 PM
+  Generated on: 12/9/2026 - 9:16:16 AM
+  Coverage date: 12/9/2026 - 9:15:05 AM - 12/9/2026 - 9:16:02 AM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1526
-  Files: 1526
+  Classes: 1528
+  Files: 1528
   Line coverage: 100%
-  Covered lines: 37931
+  Covered lines: 37961
   Uncovered lines: 0
-  Coverable lines: 37931
-  Total lines: 92885
-  Branch coverage: 99.9% (13207 of 13210)
-  Covered branches: 13207
-  Total branches: 13210
-  Method coverage: 100% (2435 of 2435)
-  Full method coverage: 100% (2435 of 2435)
-  Covered methods: 2435
-  Fully covered methods: 2435
-  Total methods: 2435
+  Coverable lines: 37961
+  Total lines: 92981
+  Branch coverage: 99.9% (13211 of 13214)
+  Covered branches: 13211
+  Total branches: 13214
+  Method coverage: 100% (2437 of 2437)
+  Full method coverage: 100% (2437 of 2437)
+  Covered methods: 2437
+  Fully covered methods: 2437
+  Total methods: 2437
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1438,6 +1438,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.ThreeFibonacciSum.ThreeFibonacciSumSimulation                                                                                            100%
   LeetCode.Algorithms.ThreeSum.ThreeSumTwoPointers                                                                                                             100%
   LeetCode.Algorithms.TimeNeededToBuyTickets.TimeNeededToBuyTicketsIterative                                                                                   100%
+  LeetCode.Algorithms.TimeNeededToReceiveCandy.TimeNeededToReceiveCandyMath                                                                                    100%
+  LeetCode.Algorithms.TimeNeededToReceiveCandy.TimeNeededToReceiveCandySimulation                                                                              100%
   LeetCode.Algorithms.ToggleLightBulbs.ToggleLightBulbsBitmask                                                                                                 100%
   LeetCode.Algorithms.ToggleLightBulbs.ToggleLightBulbsLookup                                                                                                  100%
   LeetCode.Algorithms.ToLowerCase.ToLowerCaseArray                                                                                                             100%
