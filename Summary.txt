@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/9/2026 - 9:10:56 PM
-  Coverage date: 12/9/2026 - 9:09:59 PM - 12/9/2026 - 9:10:49 PM
+  Generated on: 12/9/2026 - 9:56:47 PM
+  Coverage date: 12/9/2026 - 9:55:45 PM - 12/9/2026 - 9:56:37 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1530
-  Files: 1530
+  Classes: 1533
+  Files: 1533
   Line coverage: 100%
-  Covered lines: 38051
+  Covered lines: 38102
   Uncovered lines: 0
-  Coverable lines: 38051
-  Total lines: 93252
-  Branch coverage: 99.9% (13227 of 13230)
-  Covered branches: 13227
-  Total branches: 13230
-  Method coverage: 100% (2446 of 2446)
-  Full method coverage: 100% (2446 of 2446)
-  Covered methods: 2446
-  Fully covered methods: 2446
-  Total methods: 2446
+  Coverable lines: 38102
+  Total lines: 93428
+  Branch coverage: 99.9% (13239 of 13242)
+  Covered branches: 13239
+  Total branches: 13242
+  Method coverage: 100% (2455 of 2455)
+  Full method coverage: 100% (2455 of 2455)
+  Covered methods: 2455
+  Fully covered methods: 2455
+  Total methods: 2455
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1313,6 +1313,9 @@ LeetCode                                                                        
   LeetCode.Algorithms.SmallestMissingMultipleOfK.SmallestMissingMultipleOfKLookup                                                                              100%
   LeetCode.Algorithms.SmallestMissingNonNegativeIntegerAfterOperations.SmallestMissingNonNegativeIntegerAfterOperationsCounting                                100%
   LeetCode.Algorithms.SmallestMissingNonNegativeIntegerAfterOperations.SmallestMissingNonNegativeIntegerAfterOperationsFrequencyArray                          100%
+  LeetCode.Algorithms.SmallestNumberInInfiniteSet.SmallestInfiniteSetArray                                                                                     100%
+  LeetCode.Algorithms.SmallestNumberInInfiniteSet.SmallestInfiniteSetHashSetWithPriorityQueue                                                                  100%
+  LeetCode.Algorithms.SmallestNumberInInfiniteSet.SmallestInfiniteSetSortedSet                                                                                 100%
   LeetCode.Algorithms.SmallestNumberWithAllSetBits.SmallestNumberWithAllSetBitsBinarySearch                                                                    100%
   LeetCode.Algorithms.SmallestNumberWithAllSetBits.SmallestNumberWithAllSetBitsIterative                                                                       100%
   LeetCode.Algorithms.SmallestNumberWithAllSetBits.SmallestNumberWithAllSetBitsLinearScan                                                                      100%
