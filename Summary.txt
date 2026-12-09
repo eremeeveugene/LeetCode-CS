@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/9/2026 - 9:16:16 AM
-  Coverage date: 12/9/2026 - 9:15:05 AM - 12/9/2026 - 9:16:02 AM
+  Generated on: 12/9/2026 - 9:10:56 PM
+  Coverage date: 12/9/2026 - 9:09:59 PM - 12/9/2026 - 9:10:49 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1528
-  Files: 1528
+  Classes: 1530
+  Files: 1530
   Line coverage: 100%
-  Covered lines: 37961
+  Covered lines: 38051
   Uncovered lines: 0
-  Coverable lines: 37961
-  Total lines: 92981
-  Branch coverage: 99.9% (13211 of 13214)
-  Covered branches: 13211
-  Total branches: 13214
-  Method coverage: 100% (2437 of 2437)
-  Full method coverage: 100% (2437 of 2437)
-  Covered methods: 2437
-  Fully covered methods: 2437
-  Total methods: 2437
+  Coverable lines: 38051
+  Total lines: 93252
+  Branch coverage: 99.9% (13227 of 13230)
+  Covered branches: 13227
+  Total branches: 13230
+  Method coverage: 100% (2446 of 2446)
+  Full method coverage: 100% (2446 of 2446)
+  Covered methods: 2446
+  Fully covered methods: 2446
+  Total methods: 2446
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -306,6 +306,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.DayOfTheYear.DayOfTheYearDateParse                                                                                                       100%
   LeetCode.Algorithms.DayOfTheYear.DayOfTheYearMath                                                                                                            100%
   LeetCode.Algorithms.DecodeXORedArray.DecodeXORedArrayIterative                                                                                               100%
+  LeetCode.Algorithms.DecryptTheMessage.DecryptTheMessageSpan                                                                                                  100%
+  LeetCode.Algorithms.DecryptTheMessage.DecryptTheMessageStringBuilder                                                                                         100%
   LeetCode.Algorithms.DefangingAnIPAddress.DefangingAnIPAddressReplace                                                                                         100%
   LeetCode.Algorithms.DefangingAnIPAddress.DefangingAnIPAddressStringBuilder                                                                                   100%
   LeetCode.Algorithms.DefuseTheBomb.DefuseTheBombSlidingWindow                                                                                                 100%
