@@ -26,7 +26,7 @@ public sealed class ReplaceElementsInAnArrayLookup : IReplaceElementsInAnArray
         var n = nums.Length;
         var m = operations.Length;
 
-        Span<int> valueToIndex = stackalloc int[MaxValue + 1];
+        var valueToIndex = new int[MaxValue + 1];
 
         for (var i = 0; i < n; i++)
         {
