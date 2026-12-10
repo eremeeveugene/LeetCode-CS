@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/9/2026 - 9:56:47 PM
-  Coverage date: 12/9/2026 - 9:55:45 PM - 12/9/2026 - 9:56:37 PM
+  Generated on: 12/10/2026 - 2:18:04 PM
+  Coverage date: 12/10/2026 - 2:17:13 PM - 12/10/2026 - 2:17:56 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1533
-  Files: 1533
+  Classes: 1535
+  Files: 1535
   Line coverage: 100%
-  Covered lines: 38102
+  Covered lines: 38141
   Uncovered lines: 0
-  Coverable lines: 38102
-  Total lines: 93428
-  Branch coverage: 99.9% (13239 of 13242)
-  Covered branches: 13239
-  Total branches: 13242
-  Method coverage: 100% (2455 of 2455)
-  Full method coverage: 100% (2455 of 2455)
-  Covered methods: 2455
-  Fully covered methods: 2455
-  Total methods: 2455
+  Coverable lines: 38141
+  Total lines: 93533
+  Branch coverage: 99.9% (13247 of 13250)
+  Covered branches: 13247
+  Total branches: 13250
+  Method coverage: 100% (2457 of 2457)
+  Full method coverage: 100% (2457 of 2457)
+  Covered methods: 2457
+  Fully covered methods: 2457
+  Total methods: 2457
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1204,6 +1204,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.RepeatedSubstringPattern.RepeatedSubstringPatternConcat                                                                                  100%
   LeetCode.Algorithms.RepeatedSubstringPattern.RepeatedSubstringPatternIterative                                                                               100%
   LeetCode.Algorithms.RepeatedSubstringPattern.RepeatedSubstringPatternKMP                                                                                     100%
+  LeetCode.Algorithms.ReplaceElementsInAnArray.ReplaceElementsInAnArrayDictionary                                                                              100%
+  LeetCode.Algorithms.ReplaceElementsInAnArray.ReplaceElementsInAnArrayLookup                                                                                  100%
   LeetCode.Algorithms.ReplaceNonCoprimeNumbersInArray.ReplaceNonCoprimeNumbersInArrayGreedy                                                                    100%
   LeetCode.Algorithms.ReplaceWords.ReplaceWordsBruteForce                                                                                                      100%
   LeetCode.Algorithms.ReplaceWords.ReplaceWordsHashSet                                                                                                         100%
