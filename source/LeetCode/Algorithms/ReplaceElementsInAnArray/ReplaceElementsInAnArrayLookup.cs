@@ -14,7 +14,7 @@ namespace LeetCode.Algorithms.ReplaceElementsInAnArray;
 /// <inheritdoc />
 public sealed class ReplaceElementsInAnArrayLookup : IReplaceElementsInAnArray
 {
-    private const int MaxStackAllocLength = 1024;
+    private const int MaxValue = 1_000_000;
 
     /// <inheritdoc />
     /// <remarks>
@@ -26,27 +26,7 @@ public sealed class ReplaceElementsInAnArrayLookup : IReplaceElementsInAnArray
         var n = nums.Length;
         var m = operations.Length;
 
-        var maxValue = 0;
-
-        for (var i = 0; i < n; i++)
-        {
-            var num = nums[i];
-
-            maxValue = Math.Max(maxValue, num);
-        }
-
-        for (var i = 0; i < m; i++)
-        {
-            var operation = operations[i];
-
-            var newValue = operation[1];
-
-            maxValue = Math.Max(maxValue, newValue);
-        }
-
-        var lookupLength = maxValue + 1;
-
-        Span<int> valueToIndex = lookupLength <= MaxStackAllocLength ? stackalloc int[lookupLength] : new int[lookupLength];
+        Span<int> valueToIndex = stackalloc int[MaxValue + 1];
 
         for (var i = 0; i < n; i++)
         {
