@@ -12,47 +12,14 @@
 namespace LeetCode.Algorithms.ValidPrefixSumRearrangement;
 
 /// <inheritdoc />
-public sealed class ValidPrefixSumRearrangementBucketSort : IValidPrefixSumRearrangement
+public sealed class ValidPrefixSumRearrangementBucketSort : ValidPrefixSumRearrangementBase
 {
     /// <inheritdoc />
     /// <remarks>
     ///     Time complexity - O(n) average, O(n log n) worst case
     ///     Space complexity - O(n)
     /// </remarks>
-    public int[] RearrangeArray(int[] nums, long k)
-    {
-        var sortedNums = BucketSort(nums);
-
-        var n = sortedNums.Length;
-
-        long prefixSum = 0;
-
-        for (var i = 0; i < n; i++)
-        {
-            var num = sortedNums[i];
-
-            prefixSum += num;
-
-            if (prefixSum == k)
-            {
-                return RemoveForbiddenPrefix(sortedNums, i);
-            }
-        }
-
-        return sortedNums;
-    }
-
-    /// <summary>
-    ///     Sorts <paramref name="nums" /> by distributing its values into n equal-width buckets between the minimum and
-    ///     the maximum value and sorting each bucket.
-    /// </summary>
-    /// <param name="nums">The array of positive integers to sort.</param>
-    /// <returns>The values of <paramref name="nums" /> sorted in ascending order.</returns>
-    /// <remarks>
-    ///     Time complexity - O(n) average, O(n log n) worst case
-    ///     Space complexity - O(n)
-    /// </remarks>
-    private static int[] BucketSort(int[] nums)
+    protected override int[] Arrange(int[] nums)
     {
         var n = nums.Length;
 
@@ -134,50 +101,5 @@ public sealed class ValidPrefixSumRearrangementBucketSort : IValidPrefixSumRearr
     private static int GetBucketIndex(int num, int min, int range, int n)
     {
         return (int)((long)(num - min) * (n - 1) / range);
-    }
-
-    /// <summary>
-    ///     Breaks the only prefix of the sorted <paramref name="nums" /> whose sum is equal to k, which ends at
-    ///     <paramref name="index" />, without creating another one.
-    /// </summary>
-    /// <param name="nums">The array sorted in ascending order.</param>
-    /// <param name="index">The index where the prefix whose sum is equal to k ends.</param>
-    /// <returns>The valid rearrangement of <paramref name="nums" />, or an empty array if none exists.</returns>
-    /// <remarks>
-    ///     Time complexity - O(1)
-    ///     Space complexity - O(1)
-    /// </remarks>
-    private static int[] RemoveForbiddenPrefix(int[] nums, int index)
-    {
-        var n = nums.Length;
-        var lastIndex = n - 1;
-
-        if (index == lastIndex)
-        {
-            return [];
-        }
-
-        var num = nums[index];
-        var lastNum = nums[lastIndex];
-
-        if (num < lastNum)
-        {
-            nums[index] = lastNum;
-            nums[lastIndex] = num;
-
-            return nums;
-        }
-
-        var firstNum = nums[0];
-
-        if (firstNum == lastNum)
-        {
-            return [];
-        }
-
-        nums[0] = lastNum;
-        nums[lastIndex] = firstNum;
-
-        return nums;
     }
 }
