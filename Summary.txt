@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/11/2026 - 9:13:12 PM
-  Coverage date: 12/11/2026 - 9:11:51 PM - 12/11/2026 - 9:12:45 PM
+  Generated on: 12/12/2026 - 8:48:29 AM
+  Coverage date: 12/12/2026 - 8:47:11 AM - 12/12/2026 - 8:48:18 AM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1539
-  Files: 1539
+  Classes: 1540
+  Files: 1540
   Line coverage: 100%
-  Covered lines: 38247
+  Covered lines: 38275
   Uncovered lines: 0
-  Coverable lines: 38247
-  Total lines: 93816
-  Branch coverage: 99.9% (13275 of 13278)
-  Covered branches: 13275
-  Total branches: 13278
-  Method coverage: 100% (2463 of 2463)
-  Full method coverage: 100% (2463 of 2463)
-  Covered methods: 2463
-  Fully covered methods: 2463
-  Total methods: 2463
+  Coverable lines: 38275
+  Total lines: 93878
+  Branch coverage: 99.9% (13283 of 13286)
+  Covered branches: 13283
+  Total branches: 13286
+  Method coverage: 100% (2464 of 2464)
+  Full method coverage: 100% (2464 of 2464)
+  Covered methods: 2464
+  Fully covered methods: 2464
+  Total methods: 2464
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -881,6 +881,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.MinimumAddToMakeParenthesesValid.MinimumAddToMakeParenthesesValidIterative                                                               100%
   LeetCode.Algorithms.MinimumArrayEnd.MinimumArrayEndIterative                                                                                                 100%
   LeetCode.Algorithms.MinimumASCIIDeleteSumForTwoStrings.MinimumASCIIDeleteSumForTwoStringsDynamicProgramming                                                  100%
+  LeetCode.Algorithms.MinimumAverageDifference.MinimumAverageDifferencePrefixSum                                                                               100%
   LeetCode.Algorithms.MinimumAverageOfSmallestAndLargestElements.MinimumAverageOfSmallestAndLargestElementsCountingSort                                        100%
   LeetCode.Algorithms.MinimumAverageOfSmallestAndLargestElements.MinimumAverageOfSmallestAndLargestElementsSorting                                             100%
   LeetCode.Algorithms.MinimumBitFlipsToConvertNumber.MinimumBitFlipsToConvertNumberBitwise                                                                     100%
