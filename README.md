@@ -1074,6 +1074,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [4130. Time Needed to Receive Candy](https://leetcode.com/problems/time-needed-to-receive-candy/description/)
 - [4131. Decrypt the Message](https://leetcode.com/problems/decrypt-the-message/description/)
 - [4132. Valid Prefix Sum Rearrangement](https://leetcode.com/problems/valid-prefix-sum-rearrangement/description/)
+- [4133. Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/description/)
 
   </p>
 </details>
