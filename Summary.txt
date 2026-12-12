@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/12/2026 - 9:39:51 AM
-  Coverage date: 12/12/2026 - 9:38:51 AM - 12/12/2026 - 9:39:42 AM
+  Generated on: 12/12/2026 - 10:45:44 AM
+  Coverage date: 12/12/2026 - 10:44:42 AM - 12/12/2026 - 10:45:34 AM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1541
-  Files: 1541
+  Classes: 1542
+  Files: 1542
   Line coverage: 100%
-  Covered lines: 38373
+  Covered lines: 38392
   Uncovered lines: 0
-  Coverable lines: 38373
-  Total lines: 94109
-  Branch coverage: 99.9% (13309 of 13312)
-  Covered branches: 13309
-  Total branches: 13312
-  Method coverage: 100% (2470 of 2470)
-  Full method coverage: 100% (2470 of 2470)
-  Covered methods: 2470
-  Fully covered methods: 2470
-  Total methods: 2470
+  Coverable lines: 38392
+  Total lines: 94159
+  Branch coverage: 99.9% (13313 of 13316)
+  Covered branches: 13313
+  Total branches: 13316
+  Method coverage: 100% (2471 of 2471)
+  Full method coverage: 100% (2471 of 2471)
+  Covered methods: 2471
+  Fully covered methods: 2471
+  Total methods: 2471
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -824,6 +824,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.MaximumOddBinaryNumber.MaximumOddBinaryNumberStringBuilder                                                                               100%
   LeetCode.Algorithms.MaximumOddBinaryNumber.MaximumOddBinaryNumberStrings                                                                                     100%
   LeetCode.Algorithms.MaximumProductOfSplittedBinaryTree.MaximumProductOfSplittedBinaryTreeDepthFirstSearch                                                    100%
+  LeetCode.Algorithms.MaximumProductOfThreeElementsAfterOneReplacement.MaximumProductOfThreeElementsAfterOneReplacementGreedy                                  100%
   LeetCode.Algorithms.MaximumProductOfThreeNumbers.MaximumProductOfThreeNumbersLinear                                                                          100%
   LeetCode.Algorithms.MaximumProductOfThreeNumbers.MaximumProductOfThreeNumbersSorting                                                                         100%
   LeetCode.Algorithms.MaximumProductOfTwoDigits.MaximumProductOfTwoDigitsGreedy                                                                                100%
