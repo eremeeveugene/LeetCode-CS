@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/12/2026 - 8:48:29 AM
-  Coverage date: 12/12/2026 - 8:47:11 AM - 12/12/2026 - 8:48:18 AM
+  Generated on: 12/12/2026 - 9:39:51 AM
+  Coverage date: 12/12/2026 - 9:38:51 AM - 12/12/2026 - 9:39:42 AM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1540
-  Files: 1540
+  Classes: 1541
+  Files: 1541
   Line coverage: 100%
-  Covered lines: 38275
+  Covered lines: 38373
   Uncovered lines: 0
-  Coverable lines: 38275
-  Total lines: 93878
-  Branch coverage: 99.9% (13283 of 13286)
-  Covered branches: 13283
-  Total branches: 13286
-  Method coverage: 100% (2464 of 2464)
-  Full method coverage: 100% (2464 of 2464)
-  Covered methods: 2464
-  Fully covered methods: 2464
-  Total methods: 2464
+  Coverable lines: 38373
+  Total lines: 94109
+  Branch coverage: 99.9% (13309 of 13312)
+  Covered branches: 13309
+  Total branches: 13312
+  Method coverage: 100% (2470 of 2470)
+  Full method coverage: 100% (2470 of 2470)
+  Covered methods: 2470
+  Fully covered methods: 2470
+  Total methods: 2470
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -712,6 +712,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.LongestHappyString.LongestHappyStringGreedy                                                                                              100%
   LeetCode.Algorithms.LongestHarmoniousSubsequence.LongestHarmoniousSubsequenceDictionary                                                                      100%
   LeetCode.Algorithms.LongestIdealSubsequence.LongestIdealSubsequenceDynamicProgramming                                                                        100%
+  LeetCode.Algorithms.LongestMirrorSubsequence.LongestMirrorSubsequenceDynamicProgramming                                                                      100%
   LeetCode.Algorithms.LongestNiceSubarray.LongestNiceSubarrayBruteForce                                                                                        100%
   LeetCode.Algorithms.LongestNiceSubarray.LongestNiceSubarraySlidingWindow                                                                                     100%
   LeetCode.Algorithms.LongestPalindrome.LongestPalindromeArray                                                                                                 100%
