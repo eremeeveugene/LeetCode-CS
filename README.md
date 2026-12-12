@@ -675,6 +675,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [2241. Design an ATM Machine](https://leetcode.com/problems/design-an-atm-machine/description/)
 - [2243. Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/description/)
 - [2248. Intersection of Multiple Arrays](https://leetcode.com/problems/intersection-of-multiple-arrays/description/)
+- [2256. Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/description/)
 - [2257. Count Unguarded Cells in the Grid](https://leetcode.com/problems/count-unguarded-cells-in-the-grid/description/)
 - [2264. Largest 3-Same-Digit Number in String](https://leetcode.com/problems/largest-3-same-digit-number-in-string/description/)
 - [2265. Count Nodes Equal to Average of Subtree](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/description/)
