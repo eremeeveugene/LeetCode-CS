@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/13/2026 - 10:57:14 AM
-  Coverage date: 12/13/2026 - 10:56:06 AM - 12/13/2026 - 10:57:07 AM
+  Generated on: 12/18/2026 - 9:25:09 AM
+  Coverage date: 12/18/2026 - 9:24:18 AM - 12/18/2026 - 9:25:00 AM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1546
-  Files: 1546
+  Classes: 1548
+  Files: 1548
   Line coverage: 100%
-  Covered lines: 38480
+  Covered lines: 38525
   Uncovered lines: 0
-  Coverable lines: 38480
-  Total lines: 94449
-  Branch coverage: 99.9% (13333 of 13336)
-  Covered branches: 13333
-  Total branches: 13336
-  Method coverage: 100% (2481 of 2481)
-  Full method coverage: 100% (2481 of 2481)
-  Covered methods: 2481
-  Fully covered methods: 2481
-  Total methods: 2481
+  Coverable lines: 38525
+  Total lines: 94560
+  Branch coverage: 99.9% (13347 of 13350)
+  Covered branches: 13347
+  Total branches: 13350
+  Method coverage: 100% (2483 of 2483)
+  Full method coverage: 100% (2483 of 2483)
+  Covered methods: 2483
+  Fully covered methods: 2483
+  Total methods: 2483
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -984,6 +984,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.MinimumSumOfFourDigitNumberAfterSplittingDigits.MinimumSumOfFourDigitNumberAfterSplittingDigitsNumbers                                   100%
   LeetCode.Algorithms.MinimumSumOfSquaredDifference.MinimumSumOfSquaredDifferenceCounting                                                                      100%
   LeetCode.Algorithms.MinimumSwapsToGroupAll1Together2.MinimumSwapsToGroupAll1Together2SlidingWindow                                                           100%
+  LeetCode.Algorithms.MinimumSwapsToMoveZerosToEnd.MinimumSwapsToMoveZerosToEndCounting                                                                        100%
+  LeetCode.Algorithms.MinimumSwapsToMoveZerosToEnd.MinimumSwapsToMoveZerosToEndTwoPointers                                                                     100%
   LeetCode.Algorithms.MinimumSwapsToSortByDigitSum.MinimumSwapsToSortByDigitSumSorting                                                                         100%
   LeetCode.Algorithms.MinimumTimeDifference.MinimumTimeDifferenceBase                                                                                          100%
   LeetCode.Algorithms.MinimumTimeDifference.MinimumTimeDifferenceBucketSort                                                                                    100%
