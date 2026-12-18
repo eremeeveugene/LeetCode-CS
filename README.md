@@ -355,6 +355,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [865. Smallest Subtree with all the Deepest Nodes](https://leetcode.com/problems/smallest-subtree-with-all-the-deepest-nodes/description/)
 - [869. Reordered Power of 2](https://leetcode.com/problems/reordered-power-of-2/description/)
 - [874. Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/description/)
+- [876. Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/description/)
 - [877. Stone Game](https://leetcode.com/problems/stone-game/description/)
 - [881. Boats to Save People](https://leetcode.com/problems/boats-to-save-people/description/)
 - [884. Uncommon Words from Two Sentences](https://leetcode.com/problems/uncommon-words-from-two-sentences/description/)
