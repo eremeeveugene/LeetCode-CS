@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/18/2026 - 9:25:09 AM
-  Coverage date: 12/18/2026 - 9:24:18 AM - 12/18/2026 - 9:25:00 AM
+  Generated on: 12/18/2026 - 9:22:04 PM
+  Coverage date: 12/18/2026 - 9:21:10 PM - 12/18/2026 - 9:21:57 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1548
-  Files: 1548
+  Classes: 1549
+  Files: 1549
   Line coverage: 100%
-  Covered lines: 38525
+  Covered lines: 38535
   Uncovered lines: 0
-  Coverable lines: 38525
-  Total lines: 94560
-  Branch coverage: 99.9% (13347 of 13350)
-  Covered branches: 13347
-  Total branches: 13350
-  Method coverage: 100% (2483 of 2483)
-  Full method coverage: 100% (2483 of 2483)
-  Covered methods: 2483
-  Fully covered methods: 2483
-  Total methods: 2483
+  Coverable lines: 38535
+  Total lines: 94597
+  Branch coverage: 99.9% (13351 of 13354)
+  Covered branches: 13351
+  Total branches: 13354
+  Method coverage: 100% (2484 of 2484)
+  Full method coverage: 100% (2484 of 2484)
+  Covered methods: 2484
+  Fully covered methods: 2484
+  Total methods: 2484
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -871,6 +871,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.MergeTwoBinaryTrees.MergeTwoBinaryTreesDepthFirstSearchRecursive                                                                         100%
   LeetCode.Algorithms.MergeTwoBinaryTrees.MergeTwoBinaryTreesDepthFirstSearchStack                                                                             100%
   LeetCode.Algorithms.MergeTwoSortedLists.MergeTwoSortedListsLinear                                                                                            100%
+  LeetCode.Algorithms.MiddleOfTheLinkedList.MiddleOfTheLinkedListTwoPointers                                                                                   100%
   LeetCode.Algorithms.MinCostClimbingStairs.MinCostClimbingStairsDynamicProgramming                                                                            100%
   LeetCode.Algorithms.MinimizedMaximumOfProductsDistributedToAnyStore.MinimizedMaximumOfProductsDistributedToAnyStoreBinarySearch                              100%
   LeetCode.Algorithms.MinimizeMaximumPairSumInArray.MinimizeMaximumPairSumInArrayCounting                                                                      100%
