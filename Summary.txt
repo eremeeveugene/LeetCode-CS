@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/18/2026 - 9:22:04 PM
-  Coverage date: 12/18/2026 - 9:21:10 PM - 12/18/2026 - 9:21:57 PM
+  Generated on: 12/19/2026 - 9:47:08 PM
+  Coverage date: 12/19/2026 - 9:46:17 PM - 12/19/2026 - 9:46:59 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1549
-  Files: 1549
+  Classes: 1550
+  Files: 1550
   Line coverage: 100%
-  Covered lines: 38535
+  Covered lines: 38578
   Uncovered lines: 0
-  Coverable lines: 38535
-  Total lines: 94597
-  Branch coverage: 99.9% (13351 of 13354)
-  Covered branches: 13351
-  Total branches: 13354
-  Method coverage: 100% (2484 of 2484)
-  Full method coverage: 100% (2484 of 2484)
-  Covered methods: 2484
-  Fully covered methods: 2484
-  Total methods: 2484
+  Coverable lines: 38578
+  Total lines: 94723
+  Branch coverage: 99.9% (13361 of 13364)
+  Covered branches: 13361
+  Total branches: 13364
+  Method coverage: 100% (2489 of 2489)
+  Full method coverage: 100% (2489 of 2489)
+  Covered methods: 2489
+  Fully covered methods: 2489
+  Total methods: 2489
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -751,6 +751,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.MakeTwoArraysEqualByReversingSubarrays.MakeTwoArraysEqualByReversingSubarraysSorting                                                     100%
   LeetCode.Algorithms.MapOfHighestPeak.MapOfHighestPeakBreadthFirstSearch                                                                                      100%
   LeetCode.Algorithms.MapOfHighestPeak.MapOfHighestPeakDynamicProgramming                                                                                      100%
+  LeetCode.Algorithms.MapSumPairs.MapSumPairsTrie                                                                                                              100%
   LeetCode.Algorithms.MatrixDiagonalSum.MatrixDiagonalSumIterative                                                                                             100%
   LeetCode.Algorithms.MatrixSimilarityAfterCyclicShifts.MatrixSimilarityAfterCyclicShiftsMath                                                                  100%
   LeetCode.Algorithms.MaxChunksToMakeSorted.MaxChunksToMakeSortedIterative                                                                                     100%
