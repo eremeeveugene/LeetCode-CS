@@ -33,10 +33,10 @@ public sealed class SingleNumberHashSet : ISingleNumber
             }
         }
 
-        var result = new int[1];
+        var enumerator = numsHashSet.GetEnumerator();
 
-        numsHashSet.CopyTo(result, 0, 1);
+        enumerator.MoveNext();
 
-        return result[0];
+        return enumerator.Current;
     }
 }
