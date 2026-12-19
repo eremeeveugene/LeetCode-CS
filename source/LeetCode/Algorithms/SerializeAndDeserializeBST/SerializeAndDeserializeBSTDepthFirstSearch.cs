@@ -46,7 +46,7 @@ public sealed class SerializeAndDeserializeBSTDepthFirstSearch : ISerializeAndDe
 
         var index = 0;
 
-        return Build(values, ref index, int.MinValue, int.MaxValue);
+        return Build(values, ref index, int.MaxValue);
     }
 
     /// <summary>
@@ -73,19 +73,18 @@ public sealed class SerializeAndDeserializeBSTDepthFirstSearch : ISerializeAndDe
     }
 
     /// <summary>
-    ///     Builds the subtree whose values lie within the given bounds from the preorder values starting at
-    ///     <paramref name="index" />.
+    ///     Builds the subtree whose values do not exceed <paramref name="upperBound" /> from the preorder values starting
+    ///     at <paramref name="index" />.
     /// </summary>
     /// <param name="values">The preorder values of the tree.</param>
     /// <param name="index">The index of the next value to consume.</param>
-    /// <param name="lowerBound">The smallest value allowed in the subtree.</param>
     /// <param name="upperBound">The largest value allowed in the subtree.</param>
-    /// <returns>The root of the subtree, or <c>null</c> if the next value is outside the bounds.</returns>
+    /// <returns>The root of the subtree, or <c>null</c> if the next value exceeds <paramref name="upperBound" />.</returns>
     /// <remarks>
     ///     Time complexity - O(n)
     ///     Space complexity - O(n)
     /// </remarks>
-    private static TreeNode? Build(List<int> values, ref int index, int lowerBound, int upperBound)
+    private static TreeNode? Build(List<int> values, ref int index, int upperBound)
     {
         if (index == values.Count)
         {
@@ -94,15 +93,15 @@ public sealed class SerializeAndDeserializeBSTDepthFirstSearch : ISerializeAndDe
 
         var value = values[index];
 
-        if (value < lowerBound || value > upperBound)
+        if (value > upperBound)
         {
             return null;
         }
 
         index++;
 
-        var left = Build(values, ref index, lowerBound, value);
-        var right = Build(values, ref index, value, upperBound);
+        var left = Build(values, ref index, value);
+        var right = Build(values, ref index, upperBound);
 
         return new TreeNode(value, left, right);
     }
