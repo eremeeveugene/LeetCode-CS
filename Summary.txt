@@ -1,6 +1,6 @@
 Summary
-  Generated on: 12/19/2026 - 10:12:17 PM
-  Coverage date: 12/19/2026 - 10:11:17 PM - 12/19/2026 - 10:12:07 PM
+  Generated on: 12/20/2026 - 1:00:49 PM
+  Coverage date: 12/20/2026 - 12:59:56 PM - 12/20/2026 - 1:00:42 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
   Classes: 1550
@@ -9,10 +9,10 @@ Summary
   Covered lines: 38578
   Uncovered lines: 0
   Coverable lines: 38578
-  Total lines: 94723
-  Branch coverage: 99.9% (13361 of 13364)
-  Covered branches: 13361
-  Total branches: 13364
+  Total lines: 94722
+  Branch coverage: 99.9% (13360 of 13362)
+  Covered branches: 13360
+  Total branches: 13362
   Method coverage: 100% (2489 of 2489)
   Full method coverage: 100% (2489 of 2489)
   Covered methods: 2489
