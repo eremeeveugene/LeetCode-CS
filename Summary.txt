@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/20/2026 - 1:00:49 PM
-  Coverage date: 12/20/2026 - 12:59:56 PM - 12/20/2026 - 1:00:42 PM
+  Generated on: 12/20/2026 - 7:51:23 PM
+  Coverage date: 12/20/2026 - 7:50:32 PM - 12/20/2026 - 7:51:15 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1550
-  Files: 1550
+  Classes: 1552
+  Files: 1552
   Line coverage: 100%
-  Covered lines: 38578
+  Covered lines: 38654
   Uncovered lines: 0
-  Coverable lines: 38578
-  Total lines: 94722
-  Branch coverage: 99.9% (13360 of 13362)
-  Covered branches: 13360
-  Total branches: 13362
-  Method coverage: 100% (2489 of 2489)
-  Full method coverage: 100% (2489 of 2489)
-  Covered methods: 2489
-  Fully covered methods: 2489
-  Total methods: 2489
+  Coverable lines: 38654
+  Total lines: 94898
+  Branch coverage: 99.9% (13380 of 13382)
+  Covered branches: 13380
+  Total branches: 13382
+  Method coverage: 100% (2493 of 2493)
+  Full method coverage: 100% (2493 of 2493)
+  Covered methods: 2493
+  Fully covered methods: 2493
+  Total methods: 2493
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1428,6 +1428,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.SumOfSquareNumbers.SumOfSquareNumbersBruteForce                                                                                          100%
   LeetCode.Algorithms.SumOfSquareNumbers.SumOfSquareNumbersTwoPointers                                                                                         100%
   LeetCode.Algorithms.SumOfSquaresOfSpecialElements.SumOfSquaresOfSpecialElementsIterative                                                                     100%
+  LeetCode.Algorithms.SumOfSubarrayRanges.SumOfSubarrayRangesBruteForce                                                                                        100%
+  LeetCode.Algorithms.SumOfSubarrayRanges.SumOfSubarrayRangesStack                                                                                             100%
   LeetCode.Algorithms.SumOfUniqueElements.SumOfUniqueElementsFrequencyArray                                                                                    100%
   LeetCode.Algorithms.SumOfUniqueElements.SumOfUniqueElementsFrequencyDictionary                                                                               100%
   LeetCode.Algorithms.SumOfVariableLengthSubarrays.SumOfVariableLengthSubarraysBruteForce                                                                      100%
