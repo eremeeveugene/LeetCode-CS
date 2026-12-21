@@ -347,6 +347,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [837. New 21 Game](https://leetcode.com/problems/new-21-game/description/)
 - [838. Push Dominoes](https://leetcode.com/problems/push-dominoes/description/)
 - [840. Magic Squares In Grid](https://leetcode.com/problems/magic-squares-in-grid/description/)
+- [844. Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/description/)
 - [846. Hand of Straights](https://leetcode.com/problems/hand-of-straights/description/)
 - [857. Minimum Cost to Hire K Workers](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/description/)
 - [859. Buddy Strings](https://leetcode.com/problems/buddy-strings/description/)
