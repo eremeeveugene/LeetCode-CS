@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/20/2026 - 7:51:23 PM
-  Coverage date: 12/20/2026 - 7:50:32 PM - 12/20/2026 - 7:51:15 PM
+  Generated on: 12/21/2026 - 9:44:33 PM
+  Coverage date: 12/21/2026 - 9:43:42 PM - 12/21/2026 - 9:44:24 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1552
-  Files: 1552
+  Classes: 1555
+  Files: 1555
   Line coverage: 100%
-  Covered lines: 38654
+  Covered lines: 38721
   Uncovered lines: 0
-  Coverable lines: 38654
-  Total lines: 94898
-  Branch coverage: 99.9% (13380 of 13382)
-  Covered branches: 13380
-  Total branches: 13382
-  Method coverage: 100% (2493 of 2493)
-  Full method coverage: 100% (2493 of 2493)
-  Covered methods: 2493
-  Fully covered methods: 2493
-  Total methods: 2493
+  Coverable lines: 38721
+  Total lines: 95102
+  Branch coverage: 99.9% (13412 of 13414)
+  Covered branches: 13412
+  Total branches: 13414
+  Method coverage: 100% (2499 of 2499)
+  Full method coverage: 100% (2499 of 2499)
+  Covered methods: 2499
+  Fully covered methods: 2499
+  Total methods: 2499
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -63,6 +63,9 @@ LeetCode                                                                        
   LeetCode.Algorithms.AverageOfLevelsInBinaryTree.AverageOfLevelsInBinaryTreeBreadthFirstSearch                                                                100%
   LeetCode.Algorithms.AverageSalaryExcludingTheMinimumAndMaximumSalary.AverageSalaryExcludingTheMinimumAndMaximumSalaryIterative                               100%
   LeetCode.Algorithms.AvoidFloodInTheCity.AvoidFloodInTheCityPriorityQueue                                                                                     100%
+  LeetCode.Algorithms.BackspaceStringCompare.BackspaceStringCompareStack                                                                                       100%
+  LeetCode.Algorithms.BackspaceStringCompare.BackspaceStringCompareStackAsSpan                                                                                 100%
+  LeetCode.Algorithms.BackspaceStringCompare.BackspaceStringCompareTwoPointers                                                                                 100%
   LeetCode.Algorithms.BagOfTokens.BagOfTokensTwoPointers                                                                                                       100%
   LeetCode.Algorithms.BalanceABinarySearchTree.BalanceABinarySearchTreeInorderTraversal                                                                        100%
   LeetCode.Algorithms.BalancedBinaryTree.BalancedBinaryTreeDepthFirstSearch                                                                                    100%
