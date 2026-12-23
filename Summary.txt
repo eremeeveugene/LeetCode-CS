@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/21/2026 - 9:44:33 PM
-  Coverage date: 12/21/2026 - 9:43:42 PM - 12/21/2026 - 9:44:24 PM
+  Generated on: 12/23/2026 - 12:44:48 PM
+  Coverage date: 12/23/2026 - 12:43:28 PM - 12/23/2026 - 12:44:40 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1555
-  Files: 1555
+  Classes: 1558
+  Files: 1558
   Line coverage: 100%
-  Covered lines: 38721
+  Covered lines: 38786
   Uncovered lines: 0
-  Coverable lines: 38721
-  Total lines: 95102
-  Branch coverage: 99.9% (13412 of 13414)
-  Covered branches: 13412
-  Total branches: 13414
-  Method coverage: 100% (2499 of 2499)
-  Full method coverage: 100% (2499 of 2499)
-  Covered methods: 2499
-  Fully covered methods: 2499
-  Total methods: 2499
+  Coverable lines: 38786
+  Total lines: 95292
+  Branch coverage: 99.9% (13428 of 13430)
+  Covered branches: 13428
+  Total branches: 13430
+  Method coverage: 100% (2504 of 2504)
+  Full method coverage: 100% (2504 of 2504)
+  Covered methods: 2504
+  Fully covered methods: 2504
+  Total methods: 2504
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1469,6 +1469,9 @@ LeetCode                                                                        
   LeetCode.Algorithms.ToLowerCase.ToLowerCaseBuiltIn                                                                                                           100%
   LeetCode.Algorithms.ToLowerCase.ToLowerCaseStringBuilder                                                                                                     100%
   LeetCode.Algorithms.TopKFrequentElements.TopKFrequentElementsPriorityQueue                                                                                   100%
+  LeetCode.Algorithms.TotalCharacterScore.TotalCharacterScoreBruteForce                                                                                        100%
+  LeetCode.Algorithms.TotalCharacterScore.TotalCharacterScoreFrequencyArray                                                                                    100%
+  LeetCode.Algorithms.TotalCharacterScore.TotalCharacterScoreLookup                                                                                            100%
   LeetCode.Algorithms.TotalCharactersInStringAfterTransformations1.TotalCharactersInStringAfterTransformations1Counting                                        100%
   LeetCode.Algorithms.TotalCharactersInStringAfterTransformations2.TotalCharactersInStringAfterTransformations2MatrixExponentiation                            100%
   LeetCode.Algorithms.TrafficSignalColor.TrafficSignalColorSimulation                                                                                          100%
