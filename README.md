@@ -191,6 +191,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/description/)
 - [307. Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/description/)
 - [310. Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/description/)
+- [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/description/)
 - [326. Power of Three](https://leetcode.com/problems/power-of-three/description/)
 - [338. Counting Bits](https://leetcode.com/problems/counting-bits/description/)
 - [342. Power of Four](https://leetcode.com/problems/power-of-four/description/)
