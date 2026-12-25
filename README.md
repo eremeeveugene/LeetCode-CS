@@ -293,6 +293,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [657. Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/description/)
 - [664. Strange Printer](https://leetcode.com/problems/strange-printer/description/)
 - [670. Maximum Swap](https://leetcode.com/problems/maximum-swap/description/)
+- [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/description/)
 - [674. Longest Continuous Increasing Subsequence](https://leetcode.com/problems/longest-continuous-increasing-subsequence/description/)
 - [676. Implement Magic Dictionary](https://leetcode.com/problems/implement-magic-dictionary/description/)
 - [677. Map Sum Pairs](https://leetcode.com/problems/map-sum-pairs/description/)
