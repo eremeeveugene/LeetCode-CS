@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/24/2026 - 9:04:47 PM
-  Coverage date: 12/24/2026 - 9:03:40 PM - 12/24/2026 - 9:04:39 PM
+  Generated on: 12/25/2026 - 9:07:50 AM
+  Coverage date: 12/25/2026 - 9:07:03 AM - 12/25/2026 - 9:07:42 AM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1559
-  Files: 1559
+  Classes: 1561
+  Files: 1561
   Line coverage: 100%
-  Covered lines: 38815
+  Covered lines: 38845
   Uncovered lines: 0
-  Coverable lines: 38815
-  Total lines: 95318
-  Branch coverage: 99.9% (13436 of 13438)
-  Covered branches: 13436
-  Total branches: 13438
-  Method coverage: 100% (2507 of 2507)
-  Full method coverage: 100% (2507 of 2507)
-  Covered methods: 2507
-  Fully covered methods: 2507
-  Total methods: 2507
+  Coverable lines: 38845
+  Total lines: 95416
+  Branch coverage: 99.9% (13444 of 13446)
+  Covered branches: 13444
+  Total branches: 13446
+  Method coverage: 100% (2509 of 2509)
+  Full method coverage: 100% (2509 of 2509)
+  Covered methods: 2509
+  Fully covered methods: 2509
+  Total methods: 2509
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -69,6 +69,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.BagOfTokens.BagOfTokensTwoPointers                                                                                                       100%
   LeetCode.Algorithms.BalanceABinarySearchTree.BalanceABinarySearchTreeInorderTraversal                                                                        100%
   LeetCode.Algorithms.BalancedBinaryTree.BalancedBinaryTreeDepthFirstSearch                                                                                    100%
+  LeetCode.Algorithms.Base7.Base7Iterative                                                                                                                     100%
+  LeetCode.Algorithms.Base7.Base7StringBuilder                                                                                                                 100%
   LeetCode.Algorithms.BaseballGame.BaseballGameIterative                                                                                                       100%
   LeetCode.Algorithms.BestSightseeingPair.BestSightseeingPairBruteForce                                                                                        100%
   LeetCode.Algorithms.BestSightseeingPair.BestSightseeingPairGreedy                                                                                            100%
