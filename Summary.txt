@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/25/2026 - 9:07:50 AM
-  Coverage date: 12/25/2026 - 9:07:03 AM - 12/25/2026 - 9:07:42 AM
+  Generated on: 12/25/2026 - 9:37:19 PM
+  Coverage date: 12/25/2026 - 9:36:18 PM - 12/25/2026 - 9:37:10 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1561
-  Files: 1561
+  Classes: 1562
+  Files: 1562
   Line coverage: 100%
-  Covered lines: 38845
+  Covered lines: 38861
   Uncovered lines: 0
-  Coverable lines: 38845
-  Total lines: 95416
-  Branch coverage: 99.9% (13444 of 13446)
-  Covered branches: 13444
-  Total branches: 13446
-  Method coverage: 100% (2509 of 2509)
-  Full method coverage: 100% (2509 of 2509)
-  Covered methods: 2509
-  Fully covered methods: 2509
-  Total methods: 2509
+  Coverable lines: 38861
+  Total lines: 95457
+  Branch coverage: 99.9% (13456 of 13458)
+  Covered branches: 13456
+  Total branches: 13458
+  Method coverage: 100% (2510 of 2510)
+  Full method coverage: 100% (2510 of 2510)
+  Covered methods: 2510
+  Fully covered methods: 2510
+  Total methods: 2510
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -96,6 +96,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.BuddyStrings.BuddyStringsCounting                                                                                                        100%
   LeetCode.Algorithms.BuildArrayFromPermutation.BuildArrayFromPermutationIterative                                                                             100%
   LeetCode.Algorithms.BulbSwitcher.BulbSwitcherMath                                                                                                            100%
+  LeetCode.Algorithms.BulbSwitcher2.BulbSwitcher2Math                                                                                                          100%
   LeetCode.Algorithms.ButtonWithLongestPushTime.ButtonWithLongestPushTimeIterative                                                                             100%
   LeetCode.Algorithms.BuyTwoChocolates.BuyTwoChocolatesBruteForce                                                                                              100%
   LeetCode.Algorithms.BuyTwoChocolates.BuyTwoChocolatesMinimumTwoPrices                                                                                        100%
