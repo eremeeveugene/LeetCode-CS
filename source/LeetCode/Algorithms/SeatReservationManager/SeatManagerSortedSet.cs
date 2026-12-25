@@ -13,26 +13,25 @@ namespace LeetCode.Algorithms.SeatReservationManager;
 
 /// <inheritdoc />
 /// <remarks>
-///     Every unreserved seat is kept in a sorted set, so its minimum is always the next seat to reserve.
+///     Every seat from <c>_nextSeatNumber</c> upward has never been reserved; seats unreserved below it are kept in a
+///     sorted set.
 /// </remarks>
 public sealed class SeatManagerSortedSet : ISeatManager
 {
     private readonly SortedSet<int> _unreservedSeatNumbers = [];
 
+    private int _nextSeatNumber = 1;
+
     /// <summary>
     ///     Initializes a new seat manager with seats numbered from 1 to <paramref name="n" />, all of them available.
     /// </summary>
-    /// <param name="n">The number of seats to manage.</param>
+    /// <param name="n">The number of seats to manage; unused, as a free seat is guaranteed on every reservation.</param>
     /// <remarks>
-    ///     Time complexity - O(n log n)
-    ///     Space complexity - O(n)
+    ///     Time complexity - O(1)
+    ///     Space complexity - O(1)
     /// </remarks>
     public SeatManagerSortedSet(int n)
     {
-        for (var seatNumber = 1; seatNumber <= n; seatNumber++)
-        {
-            _unreservedSeatNumbers.Add(seatNumber);
-        }
     }
 
     /// <inheritdoc />
@@ -42,11 +41,20 @@ public sealed class SeatManagerSortedSet : ISeatManager
     /// </remarks>
     public int Reserve()
     {
-        var seatNumber = _unreservedSeatNumbers.Min;
+        if (_unreservedSeatNumbers.Count == 0)
+        {
+            var seatNumber = _nextSeatNumber;
 
-        _unreservedSeatNumbers.Remove(seatNumber);
+            _nextSeatNumber++;
 
-        return seatNumber;
+            return seatNumber;
+        }
+
+        var unreservedSeatNumber = _unreservedSeatNumbers.Min;
+
+        _unreservedSeatNumbers.Remove(unreservedSeatNumber);
+
+        return unreservedSeatNumber;
     }
 
     /// <inheritdoc />
