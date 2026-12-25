@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/25/2026 - 9:37:19 PM
-  Coverage date: 12/25/2026 - 9:36:18 PM - 12/25/2026 - 9:37:10 PM
+  Generated on: 12/25/2026 - 10:19:04 PM
+  Coverage date: 12/25/2026 - 10:18:12 PM - 12/25/2026 - 10:18:56 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1562
-  Files: 1562
+  Classes: 1564
+  Files: 1564
   Line coverage: 100%
-  Covered lines: 38861
+  Covered lines: 38895
   Uncovered lines: 0
-  Coverable lines: 38861
-  Total lines: 95457
-  Branch coverage: 99.9% (13456 of 13458)
-  Covered branches: 13456
-  Total branches: 13458
-  Method coverage: 100% (2510 of 2510)
-  Full method coverage: 100% (2510 of 2510)
-  Covered methods: 2510
-  Fully covered methods: 2510
-  Total methods: 2510
+  Coverable lines: 38895
+  Total lines: 95592
+  Branch coverage: 99.9% (13460 of 13462)
+  Covered branches: 13460
+  Total branches: 13462
+  Method coverage: 100% (2516 of 2516)
+  Full method coverage: 100% (2516 of 2516)
+  Covered methods: 2516
+  Fully covered methods: 2516
+  Total methods: 2516
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1288,6 +1288,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.SearchInBinarySearchTree.SearchInBinarySearchTreeDepthFirstSearchStack                                                                   100%
   LeetCode.Algorithms.SearchInsertPosition.SearchInsertPositionBinarySearch                                                                                    100%
   LeetCode.Algorithms.SearchInsertPosition.SearchInsertPositionIterative                                                                                       100%
+  LeetCode.Algorithms.SeatReservationManager.SeatManagerPriorityQueue                                                                                          100%
+  LeetCode.Algorithms.SeatReservationManager.SeatManagerSortedSet                                                                                              100%
   LeetCode.Algorithms.SecondLargestDigitInString.SecondLargestDigitInStringIterative                                                                           100%
   LeetCode.Algorithms.SelfDividingNumbers.SelfDividingNumbersMath                                                                                              100%
   LeetCode.Algorithms.SentenceSimilarity3.SentenceSimilarity3TwoPointers                                                                                       100%
