@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/28/2026 - 4:21:02 PM
-  Coverage date: 12/28/2026 - 4:20:12 PM - 12/28/2026 - 4:20:54 PM
+  Generated on: 12/28/2026 - 9:27:37 PM
+  Coverage date: 12/28/2026 - 9:26:38 PM - 12/28/2026 - 9:27:26 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1565
-  Files: 1565
+  Classes: 1567
+  Files: 1567
   Line coverage: 100%
-  Covered lines: 38912
+  Covered lines: 38949
   Uncovered lines: 0
-  Coverable lines: 38912
-  Total lines: 95654
-  Branch coverage: 99.9% (13464 of 13466)
-  Covered branches: 13464
-  Total branches: 13466
-  Method coverage: 100% (2518 of 2518)
-  Full method coverage: 100% (2518 of 2518)
-  Covered methods: 2518
-  Fully covered methods: 2518
-  Total methods: 2518
+  Coverable lines: 38949
+  Total lines: 95783
+  Branch coverage: 99.9% (13472 of 13474)
+  Covered branches: 13472
+  Total branches: 13474
+  Method coverage: 100% (2522 of 2522)
+  Full method coverage: 100% (2522 of 2522)
+  Covered methods: 2522
+  Fully covered methods: 2522
+  Total methods: 2522
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -447,6 +447,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.FindCommonCharacters.FindCommonCharactersDictionary                                                                                      100%
   LeetCode.Algorithms.FindCommonElementsBetweenTwoArrays.FindCommonElementsBetweenTwoArraysBruteForce                                                          100%
   LeetCode.Algorithms.FindCommonElementsBetweenTwoArrays.FindCommonElementsBetweenTwoArraysHashSet                                                             100%
+  LeetCode.Algorithms.FindConsecutiveIntegersFromDataStream.DataStreamCounting                                                                                 100%
+  LeetCode.Algorithms.FindConsecutiveIntegersFromDataStream.DataStreamQueue                                                                                    100%
   LeetCode.Algorithms.FindCorrespondingNodeOfBinaryTreeInCloneOfThatTree.FindCorrespondingNodeOfBinaryTreeInCloneOfThatTreeBreadthFirstSearch                  100%
   LeetCode.Algorithms.FindCorrespondingNodeOfBinaryTreeInCloneOfThatTree.FindCorrespondingNodeOfBinaryTreeInCloneOfThatTreeDepthFirstSearchRecursive           100%
   LeetCode.Algorithms.FindCorrespondingNodeOfBinaryTreeInCloneOfThatTree.FindCorrespondingNodeOfBinaryTreeInCloneOfThatTreeDepthFirstSearchStack               100%
