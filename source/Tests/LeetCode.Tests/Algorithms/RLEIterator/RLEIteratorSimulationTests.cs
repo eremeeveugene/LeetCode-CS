@@ -14,10 +14,10 @@ using LeetCode.Algorithms.RLEIterator;
 namespace LeetCode.Tests.Algorithms.RLEIterator;
 
 [TestClass]
-public sealed class RLEIteratorArrayTests : RLEIteratorTestsBase
+public sealed class RLEIteratorSimulationTests : RLEIteratorTestsBase
 {
     protected override IRLEIterator GetSolution(int[] encoding)
     {
-        return new RLEIteratorArray(encoding);
+        return new RLEIteratorSimulation(encoding);
     }
 }

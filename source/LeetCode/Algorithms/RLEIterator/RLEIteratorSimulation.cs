@@ -15,7 +15,7 @@ namespace LeetCode.Algorithms.RLEIterator;
 /// <remarks>
 ///     Walks the encoded array run by run, storing the number of elements left in the current run in place.
 /// </remarks>
-public sealed class RLEIteratorArray : IRLEIterator
+public sealed class RLEIteratorSimulation : IRLEIterator
 {
     private readonly int[] _encoding;
 
@@ -29,7 +29,7 @@ public sealed class RLEIteratorArray : IRLEIterator
     ///     Time complexity - O(1)
     ///     Space complexity - O(1)
     /// </remarks>
-    public RLEIteratorArray(int[] encoding)
+    public RLEIteratorSimulation(int[] encoding)
     {
         _encoding = encoding;
     }
