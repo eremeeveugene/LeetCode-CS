@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/25/2026 - 10:19:04 PM
-  Coverage date: 12/25/2026 - 10:18:12 PM - 12/25/2026 - 10:18:56 PM
+  Generated on: 12/28/2026 - 4:21:02 PM
+  Coverage date: 12/28/2026 - 4:20:12 PM - 12/28/2026 - 4:20:54 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1564
-  Files: 1564
+  Classes: 1565
+  Files: 1565
   Line coverage: 100%
-  Covered lines: 38895
+  Covered lines: 38912
   Uncovered lines: 0
-  Coverable lines: 38895
-  Total lines: 95592
-  Branch coverage: 99.9% (13460 of 13462)
-  Covered branches: 13460
-  Total branches: 13462
-  Method coverage: 100% (2516 of 2516)
-  Full method coverage: 100% (2516 of 2516)
-  Covered methods: 2516
-  Fully covered methods: 2516
-  Total methods: 2516
+  Coverable lines: 38912
+  Total lines: 95654
+  Branch coverage: 99.9% (13464 of 13466)
+  Covered branches: 13464
+  Total branches: 13466
+  Method coverage: 100% (2518 of 2518)
+  Full method coverage: 100% (2518 of 2518)
+  Covered methods: 2518
+  Fully covered methods: 2518
+  Total methods: 2518
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1256,6 +1256,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.ReverseWordsInString3.ReverseWordsInString3WithCharArray                                                                                 100%
   LeetCode.Algorithms.ReverseWordsInString3.ReverseWordsInString3WithStringBuilder                                                                             100%
   LeetCode.Algorithms.RichestCustomerWealth.RichestCustomerWealthIterative                                                                                     100%
+  LeetCode.Algorithms.RLEIterator.RLEIteratorSimulation                                                                                                        100%
   LeetCode.Algorithms.RobotBoundedInCircle.RobotBoundedInCircleSimulation                                                                                      100%
   LeetCode.Algorithms.RobotReturnToOrigin.RobotReturnToOriginSimulation                                                                                        100%
   LeetCode.Algorithms.RomanToInteger.RomanToIntegerDictionary                                                                                                  100%
