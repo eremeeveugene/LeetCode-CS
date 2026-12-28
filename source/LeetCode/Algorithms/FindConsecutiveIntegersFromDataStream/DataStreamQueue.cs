@@ -53,14 +53,16 @@ public sealed class DataStreamQueue : IDataStream
             _valueCount++;
         }
 
-        if (_lastNumsQueue.Count > _k)
+        if (_lastNumsQueue.Count <= _k)
         {
-            var removedNum = _lastNumsQueue.Dequeue();
+            return _valueCount == _k;
+        }
 
-            if (removedNum == _value)
-            {
-                _valueCount--;
-            }
+        var removedNum = _lastNumsQueue.Dequeue();
+
+        if (removedNum == _value)
+        {
+            _valueCount--;
         }
 
         return _valueCount == _k;
