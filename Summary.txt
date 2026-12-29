@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/28/2026 - 9:27:37 PM
-  Coverage date: 12/28/2026 - 9:26:38 PM - 12/28/2026 - 9:27:26 PM
+  Generated on: 12/29/2026 - 11:46:56 AM
+  Coverage date: 12/29/2026 - 11:45:34 AM - 12/29/2026 - 11:46:48 AM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1567
-  Files: 1567
+  Classes: 1568
+  Files: 1568
   Line coverage: 100%
-  Covered lines: 38949
+  Covered lines: 38972
   Uncovered lines: 0
-  Coverable lines: 38949
-  Total lines: 95783
-  Branch coverage: 99.9% (13472 of 13474)
-  Covered branches: 13472
-  Total branches: 13474
-  Method coverage: 100% (2522 of 2522)
-  Full method coverage: 100% (2522 of 2522)
-  Covered methods: 2522
-  Fully covered methods: 2522
-  Total methods: 2522
+  Coverable lines: 38972
+  Total lines: 95845
+  Branch coverage: 99.9% (13476 of 13478)
+  Covered branches: 13476
+  Total branches: 13478
+  Method coverage: 100% (2524 of 2524)
+  Full method coverage: 100% (2524 of 2524)
+  Covered methods: 2524
+  Fully covered methods: 2524
+  Total methods: 2524
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1171,6 +1171,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.RangeSumOfBST.RangeSumOfBSTDepthFirstSearchRecursive                                                                                     100%
   LeetCode.Algorithms.RangeSumOfBST.RangeSumOfBSTDepthFirstSearchStack                                                                                         100%
   LeetCode.Algorithms.RangeSumOfSortedSubarraySums.RangeSumOfSortedSubarraySumsBruteForce                                                                      100%
+  LeetCode.Algorithms.RangeSumQuery2DImmutable.RangeSumQuery2DImmutablePrefixSum                                                                               100%
   LeetCode.Algorithms.RangeSumQueryImmutable.RangeSumQueryImmutableBruteForce                                                                                  100%
   LeetCode.Algorithms.RangeSumQueryImmutable.RangeSumQueryImmutablePrefixSum                                                                                   100%
   LeetCode.Algorithms.RangeSumQueryMutable.RangeSumQueryMutablePrefixSum                                                                                       100%
