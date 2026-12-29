@@ -189,6 +189,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [290. Word Pattern](https://leetcode.com/problems/word-pattern/description/)
 - [292. Nim Game](https://leetcode.com/problems/nim-game/description/)
 - [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/description/)
+- [304. Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/description/)
 - [307. Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/description/)
 - [310. Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/description/)
 - [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/description/)
