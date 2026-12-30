@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/29/2026 - 11:46:56 AM
-  Coverage date: 12/29/2026 - 11:45:34 AM - 12/29/2026 - 11:46:48 AM
+  Generated on: 12/30/2026 - 4:25:27 PM
+  Coverage date: 12/30/2026 - 4:24:23 PM - 12/30/2026 - 4:25:04 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1568
-  Files: 1568
+  Classes: 1572
+  Files: 1572
   Line coverage: 100%
-  Covered lines: 38972
+  Covered lines: 39076
   Uncovered lines: 0
-  Coverable lines: 38972
-  Total lines: 95845
-  Branch coverage: 99.9% (13476 of 13478)
-  Covered branches: 13476
-  Total branches: 13478
-  Method coverage: 100% (2524 of 2524)
-  Full method coverage: 100% (2524 of 2524)
-  Covered methods: 2524
-  Fully covered methods: 2524
-  Total methods: 2524
+  Coverable lines: 39076
+  Total lines: 96193
+  Branch coverage: 99.9% (13490 of 13492)
+  Covered branches: 13490
+  Total branches: 13492
+  Method coverage: 100% (2542 of 2542)
+  Full method coverage: 100% (2542 of 2542)
+  Covered methods: 2542
+  Fully covered methods: 2542
+  Total methods: 2542
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -580,6 +580,9 @@ LeetCode                                                                        
   LeetCode.Algorithms.FirstUniqueEvenElement.FirstUniqueEvenElementFrequencyArray                                                                              100%
   LeetCode.Algorithms.FirstUniqueEvenElement.FirstUniqueEvenElementFrequencyDictionary                                                                         100%
   LeetCode.Algorithms.FizzBuzz.FizzBuzzIterative                                                                                                               100%
+  LeetCode.Algorithms.FlattenNestedListIterator.NestedIteratorList                                                                                             100%
+  LeetCode.Algorithms.FlattenNestedListIterator.NestedIteratorQueue                                                                                            100%
+  LeetCode.Algorithms.FlattenNestedListIterator.NestedIteratorStack                                                                                            100%
   LeetCode.Algorithms.FlipColumnsForMaximumNumberOfEqualRows.FlipColumnsForMaximumNumberOfEqualRowsDictionary                                                  100%
   LeetCode.Algorithms.FlipEquivalentBinaryTrees.FlipEquivalentBinaryTreesRecursive                                                                             100%
   LeetCode.Algorithms.FlippingAnImage.FlippingAnImageReverse                                                                                                   100%
@@ -1587,6 +1590,7 @@ LeetCode                                                                        
 
 LeetCode.Core                                                                                                                                                  100%
   LeetCode.Core.Models.ListNode                                                                                                                                100%
+  LeetCode.Core.Models.NestedInteger                                                                                                                           100%
   LeetCode.Core.Models.Node                                                                                                                                    100%
   LeetCode.Core.Models.TreeNode                                                                                                                                100%
   LeetCode.Core.Models.Trie                                                                                                                                    100%
