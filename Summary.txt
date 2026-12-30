@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/30/2026 - 4:25:27 PM
-  Coverage date: 12/30/2026 - 4:24:23 PM - 12/30/2026 - 4:25:04 PM
+  Generated on: 12/30/2026 - 8:51:08 PM
+  Coverage date: 12/30/2026 - 8:49:51 PM - 12/30/2026 - 8:50:57 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1572
-  Files: 1572
+  Classes: 1573
+  Files: 1573
   Line coverage: 100%
-  Covered lines: 39076
+  Covered lines: 39108
   Uncovered lines: 0
-  Coverable lines: 39076
-  Total lines: 96193
-  Branch coverage: 99.9% (13490 of 13492)
-  Covered branches: 13490
-  Total branches: 13492
-  Method coverage: 100% (2542 of 2542)
-  Full method coverage: 100% (2542 of 2542)
-  Covered methods: 2542
-  Fully covered methods: 2542
-  Total methods: 2542
+  Coverable lines: 39108
+  Total lines: 96280
+  Branch coverage: 99.9% (13500 of 13502)
+  Covered branches: 13500
+  Total branches: 13502
+  Method coverage: 100% (2546 of 2546)
+  Full method coverage: 100% (2546 of 2546)
+  Covered methods: 2546
+  Fully covered methods: 2546
+  Total methods: 2546
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -1473,6 +1473,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.ThreeFibonacciSum.ThreeFibonacciSumMath                                                                                                  100%
   LeetCode.Algorithms.ThreeFibonacciSum.ThreeFibonacciSumSimulation                                                                                            100%
   LeetCode.Algorithms.ThreeSum.ThreeSumTwoPointers                                                                                                             100%
+  LeetCode.Algorithms.TimeBasedKeyValueStore.TimeMapBinarySearch                                                                                               100%
   LeetCode.Algorithms.TimeNeededToBuyTickets.TimeNeededToBuyTicketsIterative                                                                                   100%
   LeetCode.Algorithms.TimeNeededToReceiveCandy.TimeNeededToReceiveCandyMath                                                                                    100%
   LeetCode.Algorithms.TimeNeededToReceiveCandy.TimeNeededToReceiveCandySimulation                                                                              100%
