@@ -195,6 +195,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/description/)
 - [326. Power of Three](https://leetcode.com/problems/power-of-three/description/)
 - [338. Counting Bits](https://leetcode.com/problems/counting-bits/description/)
+- [341. Flatten Nested List Iterator](https://leetcode.com/problems/flatten-nested-list-iterator/description/)
 - [342. Power of Four](https://leetcode.com/problems/power-of-four/description/)
 - [344. Reverse String](https://leetcode.com/problems/reverse-string/description/)
 - [345. Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/description/)
