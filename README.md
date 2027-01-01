@@ -182,6 +182,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [264. Ugly Number II](https://leetcode.com/problems/ugly-number-ii/description/)
 - [268. Missing Number](https://leetcode.com/problems/missing-number/description/)
 - [273. Integer to English Words](https://leetcode.com/problems/integer-to-english-words/description/)
+- [278. First Bad Version](https://leetcode.com/problems/first-bad-version/description/)
 - [279. Perfect Squares](https://leetcode.com/problems/perfect-squares/description/)
 - [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/description/)
 - [284. Peeking Iterator](https://leetcode.com/problems/peeking-iterator/description/)
