@@ -11,8 +11,8 @@
 
 namespace LeetCode.Algorithms.FirstBadVersion;
 
-/// <inheritdoc />
-public sealed class FirstBadVersionBinarySearch : FirstBadVersionBase
+/// <inheritdoc cref="IFirstBadVersion" />
+public sealed class FirstBadVersionBinarySearch : VersionControl, IFirstBadVersion
 {
     public FirstBadVersionBinarySearch(int badVersion) : base(badVersion)
     {
@@ -23,7 +23,7 @@ public sealed class FirstBadVersionBinarySearch : FirstBadVersionBase
     ///     Time complexity - O(log n)
     ///     Space complexity - O(1)
     /// </remarks>
-    public override int FirstBadVersion(int n)
+    public int FirstBadVersion(int n)
     {
         var left = 1;
         var right = n;

@@ -11,18 +11,17 @@
 
 namespace LeetCode.Algorithms.FirstBadVersion;
 
-/// <inheritdoc />
-public abstract class FirstBadVersionBase : IFirstBadVersion
+/// <summary>
+///     Represents the version control API, which reports whether a version is bad.
+/// </summary>
+public abstract class VersionControl
 {
     private readonly int _badVersion;
 
-    protected FirstBadVersionBase(int badVersion)
+    protected VersionControl(int badVersion)
     {
         _badVersion = badVersion;
     }
-
-    /// <inheritdoc />
-    public abstract int FirstBadVersion(int n);
 
     /// <summary>
     ///     Determines whether <paramref name="version" /> is bad.
