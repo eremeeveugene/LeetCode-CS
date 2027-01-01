@@ -1094,6 +1094,7 @@ Below are the LeetCode problems sorted by category. Click on the category names 
 - [4132. Valid Prefix Sum Rearrangement](https://leetcode.com/problems/valid-prefix-sum-rearrangement/description/)
 - [4133. Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/description/)
 - [4148. Total Character Score](https://leetcode.com/problems/total-character-score/description/)
+- [4153. Maximum Reachable Level](https://leetcode.com/problems/maximum-reachable-level/description/)
 
   </p>
 </details>
