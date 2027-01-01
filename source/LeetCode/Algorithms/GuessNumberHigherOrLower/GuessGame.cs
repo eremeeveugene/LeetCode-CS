@@ -11,19 +11,30 @@
 
 namespace LeetCode.Algorithms.GuessNumberHigherOrLower;
 
-/// <inheritdoc />
-public abstract class GuessNumberHigherOrLower : IGuessNumberHigherOrLower
+/// <summary>
+///     Represents the guess API, which compares a guess with the picked number.
+/// </summary>
+public abstract class GuessGame
 {
     private readonly int _pickedNumber;
 
-    protected GuessNumberHigherOrLower(int pickedNumber)
+    protected GuessGame(int pickedNumber)
     {
         _pickedNumber = pickedNumber;
     }
 
-    public abstract int GuessNumber(int n);
-
-    public int Guess(int num)
+    /// <summary>
+    ///     Compares <paramref name="num" /> with the picked number.
+    /// </summary>
+    /// <param name="num">The number to guess.</param>
+    /// <returns>
+    ///     0 if the guess is correct, 1 if the picked number is higher than the guess, or -1 if the picked number is lower.
+    /// </returns>
+    /// <remarks>
+    ///     Time complexity - O(1)
+    ///     Space complexity - O(1)
+    /// </remarks>
+    protected int Guess(int num)
     {
         if (num == _pickedNumber)
         {
