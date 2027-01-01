@@ -1,23 +1,23 @@
 Summary
-  Generated on: 1/1/2027 - 3:07:36 PM
-  Coverage date: 1/1/2027 - 3:06:31 PM - 1/1/2027 - 3:07:26 PM
+  Generated on: 1/1/2027 - 6:42:14 PM
+  Coverage date: 1/1/2027 - 6:41:02 PM - 1/1/2027 - 6:42:05 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1575
-  Files: 1575
+  Classes: 1576
+  Files: 1576
   Line coverage: 100%
-  Covered lines: 39134
+  Covered lines: 39148
   Uncovered lines: 0
-  Coverable lines: 39134
-  Total lines: 96377
-  Branch coverage: 99.9% (13504 of 13506)
-  Covered branches: 13504
-  Total branches: 13506
-  Method coverage: 100% (2550 of 2550)
-  Full method coverage: 100% (2550 of 2550)
-  Covered methods: 2550
-  Fully covered methods: 2550
-  Total methods: 2550
+  Coverable lines: 39148
+  Total lines: 96422
+  Branch coverage: 99.9% (13510 of 13512)
+  Covered branches: 13510
+  Total branches: 13512
+  Method coverage: 100% (2551 of 2551)
+  Full method coverage: 100% (2551 of 2551)
+  Covered methods: 2551
+  Fully covered methods: 2551
+  Total methods: 2551
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -850,6 +850,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.MaximumProductOfTwoElementsInAnArray.MaximumProductOfTwoElementsInAnArraySorting                                                         100%
   LeetCode.Algorithms.MaximumProductPairWithTargetSum.MaximumProductPairWithTargetSumBruteForce                                                                100%
   LeetCode.Algorithms.MaximumProductPairWithTargetSum.MaximumProductPairWithTargetSumLookup                                                                    100%
+  LeetCode.Algorithms.MaximumReachableLevel.MaximumReachableLevelSimulation                                                                                    100%
   LeetCode.Algorithms.MaximumScoreAfterSplittingString.MaximumScoreAfterSplittingStringIterative                                                               100%
   LeetCode.Algorithms.MaximumSubarrayWithEqualProducts.MaximumSubarrayWithEqualProductsBitmask                                                                 100%
   LeetCode.Algorithms.MaximumSubarrayWithEqualProducts.MaximumSubarrayWithEqualProductsBruteForce                                                              100%
