@@ -11,8 +11,8 @@
 
 namespace LeetCode.Algorithms.GuessNumberHigherOrLower;
 
-/// <inheritdoc />
-public sealed class GuessNumberHigherOrLowerBinarySearch : GuessNumberHigherOrLower
+/// <inheritdoc cref="IGuessNumberHigherOrLower" />
+public sealed class GuessNumberHigherOrLowerBinarySearch : GuessGame, IGuessNumberHigherOrLower
 {
     public GuessNumberHigherOrLowerBinarySearch(int pickedNumber) : base(pickedNumber)
     {
@@ -23,7 +23,7 @@ public sealed class GuessNumberHigherOrLowerBinarySearch : GuessNumberHigherOrLo
     ///     Time complexity - O(log n)
     ///     Space complexity - O(1)
     /// </remarks>
-    public override int GuessNumber(int n)
+    public int GuessNumber(int n)
     {
         var left = 1;
         var right = n;
