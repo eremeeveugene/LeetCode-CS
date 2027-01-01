@@ -1,23 +1,23 @@
 Summary
-  Generated on: 12/30/2026 - 8:51:08 PM
-  Coverage date: 12/30/2026 - 8:49:51 PM - 12/30/2026 - 8:50:57 PM
+  Generated on: 1/1/2027 - 3:07:36 PM
+  Coverage date: 1/1/2027 - 3:06:31 PM - 1/1/2027 - 3:07:26 PM
   Parser: MultiReport (2x Cobertura)
   Assemblies: 2
-  Classes: 1573
-  Files: 1573
+  Classes: 1575
+  Files: 1575
   Line coverage: 100%
-  Covered lines: 39108
+  Covered lines: 39134
   Uncovered lines: 0
-  Coverable lines: 39108
-  Total lines: 96280
-  Branch coverage: 99.9% (13500 of 13502)
-  Covered branches: 13500
-  Total branches: 13502
-  Method coverage: 100% (2546 of 2546)
-  Full method coverage: 100% (2546 of 2546)
-  Covered methods: 2546
-  Fully covered methods: 2546
-  Total methods: 2546
+  Coverable lines: 39134
+  Total lines: 96377
+  Branch coverage: 99.9% (13504 of 13506)
+  Covered branches: 13504
+  Total branches: 13506
+  Method coverage: 100% (2550 of 2550)
+  Full method coverage: 100% (2550 of 2550)
+  Covered methods: 2550
+  Fully covered methods: 2550
+  Total methods: 2550
 
 LeetCode                                                                                                                                                       100%
   LeetCode.Algorithms.AbsoluteDifferenceBetweenMaximumAndMinimumKElements.AbsoluteDifferenceBetweenMaximumAndMinimumKElementsFrequencyArray                    100%
@@ -572,6 +572,8 @@ LeetCode                                                                        
   LeetCode.Algorithms.FindXSumOfAllKLongSubarrays1.FindXSumOfAllKLongSubarrays1TwoSortedSetsSlidingWindow                                                      100%
   LeetCode.Algorithms.FindXValueOfArray1.FindXValueOfArray1DynamicProgramming                                                                                  100%
   LeetCode.Algorithms.FindXValueOfArray1.FindXValueOfArray1DynamicProgrammingMath                                                                              100%
+  LeetCode.Algorithms.FirstBadVersion.FirstBadVersionBinarySearch                                                                                              100%
+  LeetCode.Algorithms.FirstBadVersion.VersionControl                                                                                                           100%
   LeetCode.Algorithms.FirstCompletelyPaintedRowOrColumn.FirstCompletelyPaintedRowOrColumnDictionary                                                            100%
   LeetCode.Algorithms.FirstMatchingCharacterFromBothEnds.FirstMatchingCharacterFromBothEndsIterative                                                           100%
   LeetCode.Algorithms.FirstMissingPositive.FirstMissingPositiveHashSet                                                                                         100%
@@ -606,7 +608,7 @@ LeetCode                                                                        
   LeetCode.Algorithms.GoatLatin.GoatLatinSimulation                                                                                                            100%
   LeetCode.Algorithms.GreatestSumDivisibleByThree.GreatestSumDivisibleByThreeGreedy                                                                            100%
   LeetCode.Algorithms.GridGame.GridGamePrefixSum                                                                                                               100%
-  LeetCode.Algorithms.GuessNumberHigherOrLower.GuessNumberHigherOrLower                                                                                        100%
+  LeetCode.Algorithms.GuessNumberHigherOrLower.GuessGame                                                                                                       100%
   LeetCode.Algorithms.GuessNumberHigherOrLower.GuessNumberHigherOrLowerBinarySearch                                                                            100%
   LeetCode.Algorithms.HandOfStraights.HandOfStraightsDictionary                                                                                                100%
   LeetCode.Algorithms.HandOfStraights.HandOfStraightsSortedDictionary                                                                                          100%
